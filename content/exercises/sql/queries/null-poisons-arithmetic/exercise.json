@@ -1,0 +1,10 @@
+{
+  "title": "What each booking paid",
+  "language": "sql",
+  "collection": "Filtering and NULLs",
+  "order": 40,
+  "minutes": 3,
+  "idea": "Arithmetic with NULL gives NULL, so a missing value has to be replaced before it is added.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "One deadline for the batch",
+  "language": "python",
+  "collection": "Timeouts and cancellation",
+  "order": 50,
+  "minutes": 6,
+  "idea": "asyncio.wait with a timeout hands back done and pending sets without cancelling anything, so the leftovers are yours to stop.",
+  "origin": "authored",
+  "source": null
+}

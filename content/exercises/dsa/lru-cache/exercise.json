@@ -1,0 +1,12 @@
+{
+  "title": "LRU cache",
+  "collection": "Data structures",
+  "order": 10,
+  "minutes": 6,
+  "idea": "An insertion-ordered map moves a key to the end when you delete it before setting it, so its first key is always the least recently used.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [{ "id": "typescript/dsa/lru-cache", "language": "typescript" }]
+}

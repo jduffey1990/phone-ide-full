@@ -1,0 +1,10 @@
+{
+  "title": "Add up money",
+  "language": "javascript",
+  "collection": "Numbers",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Binary floating point cannot store most decimal fractions exactly, so money is added as whole cents.",
+  "origin": "authored",
+  "source": null
+}

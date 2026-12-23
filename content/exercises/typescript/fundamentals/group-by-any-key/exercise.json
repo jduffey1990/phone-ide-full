@@ -1,0 +1,10 @@
+{
+  "title": "Group by any key",
+  "language": "typescript",
+  "collection": "Generics",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A {} literal inherits keys like constructor and __proto__, so a lookup table keyed by user data needs a null prototype or a Map.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Flatten a nested list",
+  "language": "python",
+  "collection": "Python Interview Prep",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Inside a recursive generator, yield from passes every item of the inner call straight up to the caller.",
+  "origin": "jordan",
+  "source": "imported"
+}

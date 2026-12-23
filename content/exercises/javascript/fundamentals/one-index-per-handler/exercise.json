@@ -1,0 +1,10 @@
+{
+  "title": "One index per handler",
+  "language": "javascript",
+  "collection": "Scope",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A `let` in a for loop header gets a fresh binding on every iteration, while a `var` is one binding the whole loop shares.",
+  "origin": "authored",
+  "source": null
+}

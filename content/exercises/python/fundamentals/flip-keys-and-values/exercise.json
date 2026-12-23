@@ -1,0 +1,10 @@
+{
+  "title": "Flip keys and values",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 50,
+  "minutes": 2,
+  "idea": "A dict comprehension over .items() rebuilds a dict with keys and values swapped.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Sort by several keys",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 100,
+  "minutes": 4,
+  "idea": "A multi-key comparator asks each key in turn and moves to the next only when the previous one ties.",
+  "origin": "authored",
+  "source": null
+}

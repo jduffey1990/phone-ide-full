@@ -1,0 +1,10 @@
+{
+  "title": "Split / strip on a raw CSV-ish line",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 160,
+  "minutes": 5,
+  "idea": "Splitting on a comma keeps empty fields between adjacent commas, and stripping each piece then removes the stray whitespace.",
+  "origin": "jordan",
+  "source": "imported"
+}

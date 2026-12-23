@@ -1,0 +1,10 @@
+{
+  "title": "Check, then act",
+  "language": "python",
+  "collection": "Shared state",
+  "order": 10,
+  "minutes": 5,
+  "idea": "An await between checking shared state and changing it lets another task change it in between, so the check and the change need one lock around both.",
+  "origin": "authored",
+  "source": null
+}

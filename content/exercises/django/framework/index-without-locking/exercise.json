@@ -1,0 +1,10 @@
+{
+  "title": "Index without locking",
+  "language": "python",
+  "collection": "Views and operations (self-check)",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A plain CREATE INDEX blocks writes for the whole build, so a busy table needs the concurrent form, which cannot run inside a transaction.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Derive, don't sync",
+  "language": "vue",
+  "collection": "Composition (self-check)",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A value derived from state belongs in a computed, which tracks everything it reads, rather than in a copy that a watcher keeps in sync.",
+  "origin": "authored",
+  "source": null
+}

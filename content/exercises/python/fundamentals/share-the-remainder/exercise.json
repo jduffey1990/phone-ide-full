@@ -1,0 +1,10 @@
+{
+  "title": "Share the remainder",
+  "language": "python",
+  "collection": "Text, time and money",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Rounding each share separately loses or invents cents, so split in whole cents and hand the leftover cents out one at a time.",
+  "origin": "authored",
+  "source": null
+}

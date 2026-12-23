@@ -1,0 +1,10 @@
+{
+  "title": "Pipe left to right",
+  "language": "javascript",
+  "collection": "Functions",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A pipeline is a reduce over the functions, with the value as the accumulator.",
+  "origin": "authored",
+  "source": null
+}

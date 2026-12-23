@@ -1,0 +1,10 @@
+{
+  "title": "Role from text",
+  "language": "typescript",
+  "collection": "Parsing",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A const object exists at runtime, so its values can validate input that the type derived from it can only describe.",
+  "origin": "authored",
+  "source": null
+}

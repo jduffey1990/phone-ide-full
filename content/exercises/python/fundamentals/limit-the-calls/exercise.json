@@ -1,0 +1,10 @@
+{
+  "title": "Rate limit decorator",
+  "language": "python",
+  "collection": "Python Interview Prep",
+  "order": 50,
+  "minutes": 8,
+  "idea": "A decorator with arguments is three nested functions, and the state lives in the middle one.",
+  "origin": "jordan",
+  "source": "imported"
+}

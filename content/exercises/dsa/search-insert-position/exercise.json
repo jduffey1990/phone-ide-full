@@ -1,0 +1,27 @@
+{
+  "title": "Search insert position",
+  "collection": "Binary search",
+  "order": 20,
+  "minutes": 8,
+  "idea": "When a binary search misses, the low end has stopped on the first element greater than the target, which is exactly where the target would be inserted.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/binary-search-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/search-insert-position",
+      "language": "python"
+    }
+  ]
+}

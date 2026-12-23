@@ -1,0 +1,15 @@
+{
+  "title": "Prefix search",
+  "collection": "Tries",
+  "order": 10,
+  "minutes": 10,
+  "idea": "Words that share a prefix share a path in a trie, and an end-of-word mark tells a stored word apart from a prefix of a longer one.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/dsa/prefix-search", "language": "python" },
+    { "id": "typescript/dsa/complete-the-word", "language": "typescript" }
+  ]
+}

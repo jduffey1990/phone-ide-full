@@ -1,0 +1,10 @@
+{
+  "title": "Increment in the database",
+  "language": "python",
+  "collection": "Data access",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Read, add, write loses updates under concurrency, while one UPDATE that adds in place cannot.",
+  "origin": "authored",
+  "source": null
+}

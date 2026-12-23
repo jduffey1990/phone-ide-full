@@ -1,0 +1,10 @@
+{
+  "title": "End it or pass it on",
+  "language": "javascript",
+  "collection": "Middleware",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A middleware either ends the response or calls `next`, never both, because Express keeps dispatching no matter what you did to `res`.",
+  "origin": "authored",
+  "source": null
+}

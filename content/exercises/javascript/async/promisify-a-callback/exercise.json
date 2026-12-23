@@ -1,0 +1,10 @@
+{
+  "title": "Promisify a callback",
+  "language": "javascript",
+  "collection": "Promises",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Wrapping a callback API in `new Promise` turns the callback's error argument into a rejection and its value into a resolution.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Longest balanced run",
+  "collection": "Prefix sums",
+  "order": 40,
+  "minutes": 10,
+  "idea": "Two positions with the same running balance enclose a balanced run, so remembering where each balance first appeared gives the longest one.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/longest-balanced-run",
+      "language": "python"
+    }
+  ]
+}

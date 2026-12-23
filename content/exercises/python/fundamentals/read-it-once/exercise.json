@@ -1,0 +1,10 @@
+{
+  "title": "Read it once",
+  "language": "python",
+  "collection": "Iteration",
+  "order": 20,
+  "minutes": 3,
+  "idea": "An iterator is consumed by the first pass over it, so a function that needs two passes must materialize its input first.",
+  "origin": "authored",
+  "source": null
+}

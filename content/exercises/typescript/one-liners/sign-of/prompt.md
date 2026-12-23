@@ -1,0 +1,1 @@
+-1, 0 or 1 according to the sign of n. No comparisons.

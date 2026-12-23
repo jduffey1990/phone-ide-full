@@ -1,0 +1,10 @@
+{
+  "title": "Next-month retention",
+  "language": "sql",
+  "collection": "Reporting",
+  "order": 30,
+  "minutes": 8,
+  "idea": "Retention counts each user at most once, so activity has to be reduced to one row per user and month before it is joined.",
+  "origin": "authored",
+  "source": null
+}

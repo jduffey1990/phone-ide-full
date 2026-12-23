@@ -1,0 +1,10 @@
+{
+  "title": "Sort by two fields",
+  "language": "python",
+  "collection": "Sorting and keys",
+  "order": 50,
+  "minutes": 2,
+  "idea": "An item getter built with several keys returns a tuple of them, which makes a multi-field sort key without a lambda.",
+  "origin": "authored",
+  "source": null
+}

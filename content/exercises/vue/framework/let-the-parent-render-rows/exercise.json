@@ -1,0 +1,10 @@
+{
+  "title": "Let the parent render rows",
+  "language": "vue",
+  "collection": "Components (self-check)",
+  "order": 40,
+  "minutes": 4,
+  "idea": "A scoped slot is a function the parent passes down, so the child hands it data by calling it with arguments.",
+  "origin": "authored",
+  "source": null
+}

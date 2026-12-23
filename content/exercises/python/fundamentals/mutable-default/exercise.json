@@ -1,0 +1,10 @@
+{
+  "title": "The mutable default argument trap",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 120,
+  "minutes": 5,
+  "idea": "Default values are created once when the function is defined, so a list default is shared across calls unless None stands in for it.",
+  "origin": "jordan",
+  "source": "imported"
+}

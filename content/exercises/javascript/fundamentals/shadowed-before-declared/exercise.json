@@ -1,0 +1,10 @@
+{
+  "title": "Shadowed before declared",
+  "language": "javascript",
+  "collection": "Scope",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A `let` or `const` claims its name for the whole block from the first line, so reading it above its declaration throws instead of finding the outer one.",
+  "origin": "authored",
+  "source": null
+}

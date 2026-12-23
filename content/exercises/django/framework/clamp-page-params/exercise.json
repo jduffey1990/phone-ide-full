@@ -1,0 +1,10 @@
+{
+  "title": "Clamp the page params",
+  "language": "python",
+  "collection": "Requests and views",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Query parameters are untrusted strings, so each one is parsed, defaulted, and clamped before it reaches the query.",
+  "origin": "authored",
+  "source": null
+}

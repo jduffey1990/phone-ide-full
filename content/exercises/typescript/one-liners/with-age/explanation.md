@@ -1,0 +1,1 @@
+`withAge`: { ...user, age }

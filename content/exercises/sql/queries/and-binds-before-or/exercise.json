@@ -1,0 +1,10 @@
+{
+  "title": "Gear or apparel under $50",
+  "language": "sql",
+  "collection": "Filtering and NULLs",
+  "order": 30,
+  "minutes": 2,
+  "idea": "AND binds tighter than OR, so a filter that mixes them groups differently than it reads.",
+  "origin": "authored",
+  "source": null
+}

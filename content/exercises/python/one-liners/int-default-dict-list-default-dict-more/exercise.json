@@ -1,0 +1,10 @@
+{
+  "title": "Int default dict, list default dict, counts with defaultdict",
+  "language": "python",
+  "collection": "Python Vocabulary: Counter & defaultdict",
+  "order": 40,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

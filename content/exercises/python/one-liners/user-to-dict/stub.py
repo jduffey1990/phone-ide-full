@@ -1,0 +1,6 @@
+class User:
+    ...
+
+
+def to_dict(obj):
+    ...

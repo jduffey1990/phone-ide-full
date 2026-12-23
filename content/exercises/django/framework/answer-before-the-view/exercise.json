@@ -1,0 +1,10 @@
+{
+  "title": "Answer before the view",
+  "language": "python",
+  "collection": "Middleware and permissions",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Middleware can answer a request itself by returning without calling get_response, so the view and every inner layer never run.",
+  "origin": "authored",
+  "source": null
+}

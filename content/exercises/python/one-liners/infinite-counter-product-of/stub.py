@@ -1,0 +1,6 @@
+def infinite_counter(start):
+    ...
+
+
+def product_of(arr):
+    ...

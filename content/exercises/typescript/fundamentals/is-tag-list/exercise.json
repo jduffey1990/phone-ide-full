@@ -1,0 +1,10 @@
+{
+  "title": "Is it a tag list",
+  "language": "typescript",
+  "collection": "Narrowing",
+  "order": 10,
+  "minutes": 2,
+  "idea": "The compiler trusts a type guard's verdict blindly, so the guard's body has to check every element the type promises.",
+  "origin": "authored",
+  "source": null
+}

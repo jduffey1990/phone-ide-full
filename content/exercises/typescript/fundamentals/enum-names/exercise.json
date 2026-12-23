@@ -1,0 +1,10 @@
+{
+  "title": "Enum names",
+  "language": "typescript",
+  "collection": "Parsing",
+  "order": 40,
+  "minutes": 2,
+  "idea": "A numeric enum compiles to an object holding both name-to-number and number-to-name entries, so its keys are twice as many as its members.",
+  "origin": "authored",
+  "source": null
+}

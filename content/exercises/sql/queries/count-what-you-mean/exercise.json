@@ -1,0 +1,10 @@
+{
+  "title": "Three kinds of count",
+  "language": "sql",
+  "collection": "Aggregation",
+  "order": 10,
+  "minutes": 3,
+  "idea": "COUNT(*) counts rows but COUNT(expr) counts non-NULL values, so the argument decides what gets counted.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Two pass stable sort",
+  "language": "python",
+  "collection": "Language features",
+  "order": 30,
+  "minutes": 4,
+  "idea": "Because sorting is stable, sorting by the minor key first and then by the major key gives a multi-key order even when the directions differ and a key cannot be negated.",
+  "origin": "authored",
+  "source": null
+}

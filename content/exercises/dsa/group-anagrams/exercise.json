@@ -1,0 +1,43 @@
+{
+  "title": "Group anagrams",
+  "collection": "Arrays and hashing",
+  "order": 40,
+  "minutes": 10,
+  "idea": "Sorting a word's letters gives every anagram the same key, so a map from key to bucket groups them in one pass.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/group-anagrams-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/group-anagrams",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/group-anagrams-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/group-anagrams",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/dsa/group-anagrams",
+      "language": "javascript"
+    }
+  ]
+}

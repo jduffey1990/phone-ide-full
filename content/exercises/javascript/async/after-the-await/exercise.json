@@ -1,0 +1,10 @@
+{
+  "title": "After the await",
+  "language": "javascript",
+  "collection": "Event loop",
+  "order": 20,
+  "minutes": 3,
+  "idea": "An async function runs synchronously up to its first `await`, and everything after it resumes later as a microtask, even when the awaited value is already there.",
+  "origin": "authored",
+  "source": null
+}

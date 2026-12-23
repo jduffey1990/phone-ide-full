@@ -1,0 +1,23 @@
+{
+  "title": "Longest consecutive sequence",
+  "collection": "Arrays and hashing",
+  "order": 50,
+  "minutes": 15,
+  "idea": "A value starts a run only when the value just below it is absent, so counting upward from starts alone walks every run once.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/longest-consecutive",
+      "language": "python"
+    }
+  ]
+}

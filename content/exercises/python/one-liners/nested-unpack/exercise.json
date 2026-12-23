@@ -1,0 +1,10 @@
+{
+  "title": "Nested unpack",
+  "language": "python",
+  "collection": "Unpacking",
+  "order": 30,
+  "minutes": 2,
+  "idea": "Unpacking targets can be nested to match the shape of the data, so a loop can name every part of a nested tuple at once.",
+  "origin": "authored",
+  "source": null
+}

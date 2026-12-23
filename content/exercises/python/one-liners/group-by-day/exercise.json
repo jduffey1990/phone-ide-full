@@ -1,0 +1,10 @@
+{
+  "title": "Group by day",
+  "language": "python",
+  "collection": "itertools and collections",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Grouping consecutive items only merges runs that are next to each other, so the input has to be sorted by the same key first.",
+  "origin": "authored",
+  "source": null
+}

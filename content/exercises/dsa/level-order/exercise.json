@@ -1,0 +1,31 @@
+{
+  "title": "Level order traversal",
+  "collection": "Trees",
+  "order": 10,
+  "minutes": 10,
+  "idea": "Counting the queue before draining it fixes how many nodes belong to the current level, so children added meanwhile wait for the next one.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/level-order",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/level-order-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/level-order",
+      "language": "typescript"
+    }
+  ]
+}

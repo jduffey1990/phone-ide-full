@@ -1,0 +1,10 @@
+{
+  "title": "Counts with get, group by first letter",
+  "language": "python",
+  "collection": "Python Vocabulary: Counter & defaultdict",
+  "order": 50,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

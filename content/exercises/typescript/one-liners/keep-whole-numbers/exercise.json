@@ -1,0 +1,10 @@
+{
+  "title": "Keep whole numbers",
+  "language": "typescript",
+  "collection": "Map and filter",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Returning [] or [x] from flatMap filters and converts in one pass, so the check can look at the raw string before it becomes a number.",
+  "origin": "authored",
+  "source": null
+}

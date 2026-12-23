@@ -1,0 +1,1 @@
+`isWhole`: Number.isInteger(x)

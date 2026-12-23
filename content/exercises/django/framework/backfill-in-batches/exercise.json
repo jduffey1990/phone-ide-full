@@ -1,0 +1,10 @@
+{
+  "title": "Backfill in batches",
+  "language": "python",
+  "collection": "Views and operations (self-check)",
+  "order": 40,
+  "minutes": 7,
+  "idea": "A backfill over a big table walks it in primary key ranges, one short UPDATE per range, so memory and lock time stay bounded.",
+  "origin": "authored",
+  "source": null
+}

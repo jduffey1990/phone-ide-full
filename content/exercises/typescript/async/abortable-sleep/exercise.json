@@ -1,0 +1,10 @@
+{
+  "title": "Sleep you can cancel",
+  "language": "typescript",
+  "collection": "Cancellation",
+  "order": 20,
+  "minutes": 4,
+  "idea": "An abortable wait must handle a signal that is already aborted, react to the abort event, and clear its timer, because the event will not fire twice.",
+  "origin": "authored",
+  "source": null
+}

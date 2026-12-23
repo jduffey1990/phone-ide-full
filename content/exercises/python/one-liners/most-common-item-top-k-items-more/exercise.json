@@ -1,0 +1,10 @@
+{
+  "title": "Most common item, top k items, word frequencies",
+  "language": "python",
+  "collection": "Python Vocabulary: Counter & defaultdict",
+  "order": 20,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

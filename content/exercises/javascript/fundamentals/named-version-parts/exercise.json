@@ -1,0 +1,10 @@
+{
+  "title": "Version parts by name",
+  "language": "javascript",
+  "collection": "Regex",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Named groups put each capture on `match.groups` under its name, so the code reads captures by meaning instead of position.",
+  "origin": "authored",
+  "source": null
+}

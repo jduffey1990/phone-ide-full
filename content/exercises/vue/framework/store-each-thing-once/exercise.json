@@ -1,0 +1,10 @@
+{
+  "title": "Store each thing once",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 60,
+  "minutes": 6,
+  "idea": "Normalized state keeps each entity once, keyed by id, so a change to it shows up everywhere it is referenced.",
+  "origin": "authored",
+  "source": null
+}

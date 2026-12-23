@@ -1,0 +1,23 @@
+{
+  "title": "Pop from a heap",
+  "collection": "Heaps",
+  "order": 40,
+  "minutes": 10,
+  "idea": "Popping a binary heap moves the last leaf to the root and sifts it down toward the smaller child, restoring order in O(log n).",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "typescript/dsa/heap-pop",
+      "language": "typescript"
+    }
+  ]
+}

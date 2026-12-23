@@ -1,0 +1,10 @@
+{
+  "title": "Find the failed reading",
+  "language": "typescript",
+  "collection": "Copying and equality",
+  "order": 20,
+  "minutes": 2,
+  "idea": "NaN is not equal to itself under ===, which indexOf uses, while includes uses SameValueZero and does find it.",
+  "origin": "authored",
+  "source": null
+}

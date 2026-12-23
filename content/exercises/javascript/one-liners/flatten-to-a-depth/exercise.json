@@ -1,0 +1,10 @@
+{
+  "title": "Flatten to a depth",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 80,
+  "minutes": 2,
+  "idea": "Flattening takes a depth, and only arrays nested deeper than that depth stay arrays.",
+  "origin": "authored",
+  "source": null
+}

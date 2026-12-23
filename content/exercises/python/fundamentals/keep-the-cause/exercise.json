@@ -1,0 +1,10 @@
+{
+  "title": "Keep the cause",
+  "language": "python",
+  "collection": "Errors and cleanup",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Raising with `from` records the original exception as the explicit cause, so the new error carries the reason it happened.",
+  "origin": "authored",
+  "source": null
+}

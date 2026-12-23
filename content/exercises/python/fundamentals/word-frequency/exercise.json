@@ -1,0 +1,10 @@
+{
+  "title": "Word frequency",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 10,
+  "minutes": 3,
+  "idea": "defaultdict(int) starts every new key at 0, so counts[word] += 1 needs no existence check.",
+  "origin": "jordan",
+  "source": "imported"
+}

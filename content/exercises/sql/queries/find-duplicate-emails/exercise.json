@@ -1,0 +1,10 @@
+{
+  "title": "Find duplicate emails",
+  "language": "sql",
+  "collection": "Data quality",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Grouping on a normalized key exposes duplicates that the raw values hide.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Keep the fourth parameter",
+  "language": "javascript",
+  "collection": "Errors",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Express recognizes an error handler only by its four declared parameters, so `next` stays in the signature even when lint calls it unused.",
+  "origin": "authored",
+  "source": null
+}

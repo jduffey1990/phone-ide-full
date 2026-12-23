@@ -1,0 +1,10 @@
+{
+  "title": "Provide the ref",
+  "language": "vue",
+  "collection": "Composition (self-check)",
+  "order": 40,
+  "minutes": 4,
+  "idea": "Provide and inject pass a value down unchanged, so only a ref passed whole, not its current value, stays reactive in descendants.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Card plus cash",
+  "language": "sql",
+  "collection": "Set operations",
+  "order": 10,
+  "minutes": 3,
+  "idea": "UNION removes duplicate rows, so stacking amounts with it silently drops payments that happen to be equal.",
+  "origin": "authored",
+  "source": null
+}

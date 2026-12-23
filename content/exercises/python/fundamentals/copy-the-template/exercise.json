@@ -1,0 +1,10 @@
+{
+  "title": "Copy the template",
+  "language": "python",
+  "collection": "Values and identity",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A shallow copy makes a new outer container that still holds the same inner objects, so nested data needs a deep copy to be independent.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Orders without a coupon",
+  "language": "sql",
+  "collection": "Filtering and NULLs",
+  "order": 10,
+  "minutes": 2,
+  "idea": "NULL is not equal to anything, not even another NULL, so = NULL matches no rows.",
+  "origin": "authored",
+  "source": null
+}

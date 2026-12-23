@@ -1,0 +1,1 @@
+`signOf`: Math.sign

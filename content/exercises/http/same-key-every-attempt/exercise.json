@@ -1,0 +1,14 @@
+{
+  "title": "Same key every attempt",
+  "collection": "Resilience",
+  "order": 40,
+  "minutes": 4,
+  "idea": "A retried POST can create the thing twice unless every attempt carries the same idempotency key, made once before the first try.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/same-key-every-attempt", "language": "python" }
+  ]
+}

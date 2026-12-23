@@ -1,0 +1,10 @@
+{
+  "title": "Enumerate from a start",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 130,
+  "minutes": 2,
+  "idea": "Passing a start argument to enumerate makes the numbering begin at any value, with no manual counter.",
+  "origin": "jordan",
+  "source": "imported"
+}

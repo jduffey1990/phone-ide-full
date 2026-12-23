@@ -1,0 +1,10 @@
+{
+  "title": "Group names by category",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 20,
+  "minutes": 3,
+  "idea": "defaultdict(list) gives every new key its own empty list, ready to append to.",
+  "origin": "jordan",
+  "source": "imported"
+}

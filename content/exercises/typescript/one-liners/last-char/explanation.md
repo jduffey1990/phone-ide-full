@@ -1,0 +1,1 @@
+`lastChar`: at(-1)

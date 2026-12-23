@@ -1,0 +1,10 @@
+{
+  "title": "Keep only these types",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 110,
+  "minutes": 3,
+  "idea": "Because isinstance accepts a tuple of types, the tuple that *types collects can be passed to it unchanged.",
+  "origin": "jordan",
+  "source": "imported"
+}

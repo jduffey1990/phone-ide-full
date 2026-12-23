@@ -1,0 +1,10 @@
+{
+  "title": "Exclude needs all",
+  "language": "python",
+  "collection": "Data access",
+  "order": 50,
+  "minutes": 3,
+  "idea": "exclude with several keyword arguments removes only the rows that match all of them at once.",
+  "origin": "authored",
+  "source": null
+}

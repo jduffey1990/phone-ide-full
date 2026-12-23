@@ -1,0 +1,6 @@
+def swap_first_last(arr):
+    ...
+
+
+def names_from_dicts(people):
+    ...

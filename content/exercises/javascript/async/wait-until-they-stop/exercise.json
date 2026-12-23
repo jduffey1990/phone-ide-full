@@ -1,0 +1,10 @@
+{
+  "title": "Wait until they stop",
+  "language": "javascript",
+  "collection": "Timing",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A debounce cancels the pending timer on every call, so the function runs once, a fixed time after the calls stop.",
+  "origin": "authored",
+  "source": null
+}

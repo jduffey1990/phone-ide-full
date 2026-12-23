@@ -1,0 +1,10 @@
+{
+  "title": "Orphaned order lines",
+  "language": "sql",
+  "collection": "Data quality",
+  "order": 30,
+  "minutes": 5,
+  "idea": "An orphan is a reference that is set but points at nothing, so the check must skip references that were never set.",
+  "origin": "authored",
+  "source": null
+}

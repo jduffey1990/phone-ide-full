@@ -1,0 +1,10 @@
+{
+  "title": "Latest order status",
+  "language": "python",
+  "collection": "Models and querysets (self-check)",
+  "order": 40,
+  "minutes": 5,
+  "idea": "A correlated subquery brings one value from the newest related row onto each parent row without a join that multiplies rows.",
+  "origin": "authored",
+  "source": null
+}

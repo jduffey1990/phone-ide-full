@@ -1,0 +1,10 @@
+{
+  "title": "Take from an endless list",
+  "language": "typescript",
+  "collection": "Iteration",
+  "order": 10,
+  "minutes": 4,
+  "idea": "A generator runs only when pulled, so take must stop pulling at n, and leaving a for-of early closes the source.",
+  "origin": "authored",
+  "source": null
+}

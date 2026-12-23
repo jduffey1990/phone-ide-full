@@ -1,0 +1,10 @@
+{
+  "title": "Yesterday, today, tomorrow",
+  "language": "typescript",
+  "collection": "Intl",
+  "order": 30,
+  "minutes": 2,
+  "idea": "RelativeTimeFormat counts by default, so the words yesterday and tomorrow only appear when you ask for numeric auto.",
+  "origin": "authored",
+  "source": null
+}

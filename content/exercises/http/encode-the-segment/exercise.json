@@ -1,0 +1,14 @@
+{
+  "title": "Encode the path segment",
+  "collection": "Requests",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A value placed in a URL path must be encoded as one segment, slash included, or it can point the request somewhere else.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/encode-the-segment", "language": "python" }
+  ]
+}

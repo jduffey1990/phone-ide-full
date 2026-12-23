@@ -1,0 +1,10 @@
+{
+  "title": "Omit some keys",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 20,
+  "minutes": 2,
+  "idea": "Filtering an object's entries and rebuilding it gives a new object without those keys, leaving the original alone.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,2 @@
+function* take(n, iterable) {
+}

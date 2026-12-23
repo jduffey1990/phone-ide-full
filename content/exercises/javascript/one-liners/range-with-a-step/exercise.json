@@ -1,0 +1,10 @@
+{
+  "title": "Range with a step",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 70,
+  "minutes": 3,
+  "idea": "A range has ceil(distance / step) values, never fewer than zero, and each value is computed from its index.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,17 @@
+{
+  "python/fundamentals": ["Values and identity", "Functions", "Iteration", "Classes", "Dataclasses", "Errors and cleanup", "Language features", "Text, time and money"],
+  "python/one-liners": ["Strings", "Lists", "Dicts", "Sets", "Comprehensions", "Sorting and keys", "itertools and collections", "Unpacking"],
+  "python/async": ["Coroutines", "Concurrency", "Timeouts and cancellation", "Bounded concurrency", "Queues", "Errors", "Shared state", "Async for and async with"],
+  "typescript/fundamentals": ["Narrowing", "Unions", "Parsing", "Generics", "Defaults", "Closures and this", "Classes", "Iteration", "Copying and equality", "Errors"],
+  "typescript/one-liners": ["Reduce", "Map and filter", "Entries", "Intl", "Regex", "Sorting", "Sets", "Destructuring"],
+  "typescript/async": ["Promises", "Cancellation", "Timing", "Concurrency", "Streams"],
+  "javascript/fundamentals": ["Scope", "Functions and this", "Objects", "Values", "Numbers", "Arrays", "Copying", "Maps and Sets", "Iteration", "Syntax", "JSON and dates", "Regex", "Errors"],
+  "javascript/one-liners": ["Arrays", "Objects", "Functions"],
+  "javascript/async": ["Event loop", "Promises", "Control", "Timing", "Async iteration", "Sharing work"],
+  "dsa": ["Arrays and hashing", "Two pointers", "Sliding window", "Prefix sums", "Stacks", "Binary search", "Linked lists", "Trees", "Heaps", "Intervals", "Grids and graphs", "Backtracking", "Dynamic programming", "Tries", "Data structures", "Strings and simulation"],
+  "http": ["Requests", "Data shape", "Pagination", "Concurrency", "Resilience", "Caching", "JSONPlaceholder client"],
+  "django/framework": ["Requests and views", "Middleware and permissions", "Data access", "Models and querysets (self-check)", "Views and operations (self-check)"],
+  "express/framework": ["Middleware", "How Express dispatches", "Errors", "Auth", "Validation", "HTTP semantics"],
+  "vue/framework": ["Reactivity from scratch", "Component logic", "Components (self-check)", "Composition (self-check)"],
+  "sql/queries": ["Filtering and NULLs", "Joins", "Aggregation", "Subqueries and CTEs", "Window functions", "Dates and strings", "Set operations", "Data quality", "Reporting"]
+}

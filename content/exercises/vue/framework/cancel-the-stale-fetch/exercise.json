@@ -1,0 +1,10 @@
+{
+  "title": "Cancel the stale fetch",
+  "language": "vue",
+  "collection": "Composition (self-check)",
+  "order": 30,
+  "minutes": 6,
+  "idea": "A watcher's cleanup runs before its next run, which is where the previous run's request gets cancelled.",
+  "origin": "authored",
+  "source": null
+}

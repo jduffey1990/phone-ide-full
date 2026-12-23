@@ -1,0 +1,10 @@
+{
+  "title": "Distinct domains",
+  "language": "python",
+  "collection": "Comprehensions",
+  "order": 40,
+  "minutes": 2,
+  "idea": "Splitting once from the right isolates the last field even when the earlier part may contain the separator.",
+  "origin": "authored",
+  "source": null
+}

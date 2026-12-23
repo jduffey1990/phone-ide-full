@@ -1,0 +1,10 @@
+{
+  "title": "Rooms without cancellations",
+  "language": "python",
+  "collection": "Dicts",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Filtering inside a dict comprehension happens before the write, so a skipped entry can never overwrite a kept one.",
+  "origin": "authored",
+  "source": null
+}

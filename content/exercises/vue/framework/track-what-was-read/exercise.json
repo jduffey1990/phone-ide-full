@@ -1,0 +1,10 @@
+{
+  "title": "Track what was read",
+  "language": "javascript",
+  "collection": "Reactivity from scratch",
+  "order": 10,
+  "minutes": 8,
+  "idea": "A reactive value learns who depends on it at read time, by checking which effect is running at that moment.",
+  "origin": "authored",
+  "source": null
+}

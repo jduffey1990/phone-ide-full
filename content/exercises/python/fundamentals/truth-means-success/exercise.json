@@ -1,0 +1,10 @@
+{
+  "title": "Truth means success",
+  "language": "python",
+  "collection": "Values and identity",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A truth test calls __bool__ and falls back to __len__ when there is none, so a class with a length is falsy whenever that length is zero.",
+  "origin": "authored",
+  "source": null
+}

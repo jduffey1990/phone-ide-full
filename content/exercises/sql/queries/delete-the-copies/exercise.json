@@ -1,0 +1,10 @@
+{
+  "title": "Delete the copies",
+  "language": "sql",
+  "collection": "Data quality",
+  "order": 40,
+  "minutes": 5,
+  "idea": "A row is a copy when an older row has an equal value, and a correlated EXISTS can test that row by row.",
+  "origin": "authored",
+  "source": null
+}

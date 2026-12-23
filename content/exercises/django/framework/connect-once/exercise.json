@@ -1,0 +1,10 @@
+{
+  "title": "Connect once",
+  "language": "python",
+  "collection": "Data access",
+  "order": 60,
+  "minutes": 5,
+  "idea": "Keying receivers by a dispatch id makes connecting idempotent, so a module imported twice does not double a side effect.",
+  "origin": "authored",
+  "source": null
+}

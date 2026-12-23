@@ -1,0 +1,10 @@
+{
+  "title": "Rows to columns",
+  "language": "python",
+  "collection": "Unpacking",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Star-unpacking the rows into zip hands each row over as its own argument, so zip pairs up the columns.",
+  "origin": "authored",
+  "source": null
+}

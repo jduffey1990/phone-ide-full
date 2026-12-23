@@ -1,0 +1,10 @@
+{
+  "title": "Partition in one pass",
+  "language": "typescript",
+  "collection": "Generics",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A tuple return hands back two results from a single pass, and the caller names them by destructuring.",
+  "origin": "authored",
+  "source": null
+}

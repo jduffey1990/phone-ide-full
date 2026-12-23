@@ -1,0 +1,14 @@
+{
+  "title": "Longest rising subsequence",
+  "collection": "Dynamic programming",
+  "order": 40,
+  "minutes": 10,
+  "idea": "Keeping the smallest possible tail for each subsequence length makes the tails sorted, so each number is placed with a binary search.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/dsa/longest-rising-subsequence", "language": "python" }
+  ]
+}

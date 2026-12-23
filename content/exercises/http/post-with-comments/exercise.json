@@ -1,0 +1,23 @@
+{
+  "title": "Attach comments to a post",
+  "collection": "JSONPlaceholder client",
+  "order": 70,
+  "minutes": 8,
+  "idea": "Building each comment from a named list of fields is a whitelist, so a field the API adds later never leaks through.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/post-with-comments",
+      "language": "python"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Strip punctuation",
+  "language": "python",
+  "collection": "Python Standard Library: Regex, String and JSON",
+  "order": 100,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

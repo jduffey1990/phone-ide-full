@@ -1,0 +1,10 @@
+{
+  "title": "Who are you",
+  "language": "javascript",
+  "collection": "Auth",
+  "order": 10,
+  "minutes": 4,
+  "idea": "An auth middleware has to treat every malformed Authorization header as a 401, because the handlers after it trust `req.user` without checking.",
+  "origin": "authored",
+  "source": null
+}

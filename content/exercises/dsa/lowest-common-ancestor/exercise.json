@@ -1,0 +1,23 @@
+{
+  "title": "Lowest common ancestor in a search tree",
+  "collection": "Trees",
+  "order": 50,
+  "minutes": 8,
+  "idea": "Walking down a search tree while both targets lie on the same side stops at the first node where they split, which is their lowest common ancestor.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/lowest-common-ancestor",
+      "language": "python"
+    }
+  ]
+}

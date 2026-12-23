@@ -1,0 +1,23 @@
+{
+  "title": "Find pivot index",
+  "collection": "Prefix sums",
+  "order": 10,
+  "minutes": 8,
+  "idea": "With the total known up front, the sum to the right of any index is the total minus the running left sum minus the element itself, so no second scan is needed.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/pivot-index",
+      "language": "python"
+    }
+  ]
+}

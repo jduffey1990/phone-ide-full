@@ -1,0 +1,10 @@
+{
+  "title": "A grid with separate rows",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 30,
+  "minutes": 2,
+  "idea": "`fill` puts the same value in every slot, so filling with an array makes every row the same array.",
+  "origin": "authored",
+  "source": null
+}

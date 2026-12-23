@@ -1,0 +1,2 @@
+def reformat(s):
+    pass

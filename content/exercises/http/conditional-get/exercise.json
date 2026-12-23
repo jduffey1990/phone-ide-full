@@ -1,0 +1,15 @@
+{
+  "title": "Conditional GET",
+  "collection": "Caching",
+  "order": 20,
+  "minutes": 8,
+  "idea": "Sending the stored ETag in If-None-Match lets the server answer 304 with no body, which means the copy you already have is still current.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/conditional-get", "language": "python" },
+    { "id": "typescript/apis/revalidate-with-etag", "language": "typescript" }
+  ]
+}

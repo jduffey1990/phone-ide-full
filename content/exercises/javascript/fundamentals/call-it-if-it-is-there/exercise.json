@@ -1,0 +1,10 @@
+{
+  "title": "Call it if it is there",
+  "language": "javascript",
+  "collection": "Syntax",
+  "order": 20,
+  "minutes": 2,
+  "idea": "Optional chaining stops the whole rest of the expression, a call included, when the part on its left is null or undefined.",
+  "origin": "authored",
+  "source": null
+}

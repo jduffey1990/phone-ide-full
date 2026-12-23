@@ -1,0 +1,10 @@
+{
+  "title": "Float -> int conversion gotchas",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 80,
+  "minutes": 5,
+  "idea": "A float price times 100 can land just below the whole number, so int truncates a cent away while round goes to the nearest.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Group by any key",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Grouping into an object with no prototype means a key like `\"constructor\"` starts as an empty bucket instead of an inherited function.",
+  "origin": "authored",
+  "source": null
+}

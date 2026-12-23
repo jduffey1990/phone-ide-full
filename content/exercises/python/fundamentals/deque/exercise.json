@@ -1,0 +1,10 @@
+{
+  "title": "Collections.deque with maxlen (a ring buffer)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 240,
+  "minutes": 5,
+  "idea": "A deque with maxlen drops the oldest item from the front whenever a new one is appended past the limit.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Make date, days in month",
+  "language": "typescript",
+  "collection": "TS Standard Library: Dates",
+  "order": 90,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

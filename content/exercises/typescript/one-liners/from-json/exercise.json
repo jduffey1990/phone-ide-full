@@ -1,0 +1,10 @@
+{
+  "title": "From json",
+  "language": "typescript",
+  "collection": "TS Standard Library: JSON and Data",
+  "order": 20,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

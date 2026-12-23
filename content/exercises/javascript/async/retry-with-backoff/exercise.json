@@ -1,0 +1,10 @@
+{
+  "title": "Retry with backoff",
+  "language": "javascript",
+  "collection": "Control",
+  "order": 30,
+  "minutes": 5,
+  "idea": "A retry loop has to `await` the call inside its `try`, or a rejected promise slips past the `catch` without being retried.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Out of sync",
+  "language": "python",
+  "collection": "Sets",
+  "order": 30,
+  "minutes": 1,
+  "idea": "The symmetric difference of two sets is everything in exactly one of them.",
+  "origin": "authored",
+  "source": null
+}

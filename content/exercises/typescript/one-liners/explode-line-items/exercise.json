@@ -1,0 +1,10 @@
+{
+  "title": "One row per item",
+  "language": "typescript",
+  "collection": "Map and filter",
+  "order": 20,
+  "minutes": 3,
+  "idea": "flatMap flattens exactly one level, so each input can produce zero, one, or many output rows.",
+  "origin": "authored",
+  "source": null
+}

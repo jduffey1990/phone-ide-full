@@ -1,0 +1,10 @@
+{
+  "title": "Count each",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Counting into a Map keeps every key exactly as it is, where object keys would turn `1` and `\"1\"` into the same key.",
+  "origin": "authored",
+  "source": null
+}

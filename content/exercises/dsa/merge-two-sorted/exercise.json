@@ -1,0 +1,23 @@
+{
+  "title": "Merge two sorted lists",
+  "collection": "Linked lists",
+  "order": 20,
+  "minutes": 6,
+  "idea": "A placeholder node in front of the result removes the special case for the first node, so every step is the same splice.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/merge-two-sorted",
+      "language": "python"
+    }
+  ]
+}

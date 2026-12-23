@@ -1,0 +1,10 @@
+{
+  "title": "The slicing family",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 100,
+  "minutes": 5,
+  "idea": "A slice with a negative step reverses, a step of 2 skips every other item, and a negative start counts from the end.",
+  "origin": "jordan",
+  "source": "imported"
+}

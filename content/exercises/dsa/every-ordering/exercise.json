@@ -1,0 +1,23 @@
+{
+  "title": "Every ordering",
+  "collection": "Backtracking",
+  "order": 20,
+  "minutes": 7,
+  "idea": "Each position picks one item not used yet, so tracking what is used lets one path list produce all n factorial orderings.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/every-ordering",
+      "language": "python"
+    }
+  ]
+}

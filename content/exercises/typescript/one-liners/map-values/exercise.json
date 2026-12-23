@@ -1,0 +1,10 @@
+{
+  "title": "Transform every value",
+  "language": "typescript",
+  "collection": "Entries",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Object.entries and Object.fromEntries let you treat an object as a list of pairs, map the pairs, and build a new object.",
+  "origin": "authored",
+  "source": null
+}

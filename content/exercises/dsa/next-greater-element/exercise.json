@@ -1,0 +1,23 @@
+{
+  "title": "Next greater element",
+  "collection": "Stacks",
+  "order": 50,
+  "minutes": 12,
+  "idea": "One pass with a stack of values still waiting records every value's next greater in a map, so each query becomes a lookup.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/next-greater-element",
+      "language": "python"
+    }
+  ]
+}

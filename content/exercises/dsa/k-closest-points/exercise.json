@@ -1,0 +1,23 @@
+{
+  "title": "K closest points to the origin",
+  "collection": "Heaps",
+  "order": 20,
+  "minutes": 10,
+  "idea": "Keeping the k smallest means evicting the largest, so the heap must hold the farthest point on top.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/k-closest-points",
+      "language": "python"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Three-day average",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 60,
+  "minutes": 4,
+  "idea": "A ROWS frame names exactly which neighbors a window sees, which turns the default running frame into a fixed-width sliding one.",
+  "origin": "authored",
+  "source": null
+}

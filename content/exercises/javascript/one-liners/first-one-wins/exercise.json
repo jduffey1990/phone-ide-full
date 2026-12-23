@@ -1,0 +1,10 @@
+{
+  "title": "First one wins",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Setting an existing Map key replaces its value but keeps its original position, so building a Map from a list keeps the last item per key, not the first.",
+  "origin": "authored",
+  "source": null
+}

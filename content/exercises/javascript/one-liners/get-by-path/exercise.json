@@ -1,0 +1,10 @@
+{
+  "title": "Get by path",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 40,
+  "minutes": 3,
+  "idea": "Walking a path with optional chaining turns any missing step into `undefined` instead of a crash, so only `undefined` should trigger the fallback.",
+  "origin": "authored",
+  "source": null
+}

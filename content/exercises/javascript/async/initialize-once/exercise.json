@@ -1,0 +1,10 @@
+{
+  "title": "Initialize once",
+  "language": "javascript",
+  "collection": "Sharing work",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Caching the promise rather than its result means callers that arrive while it is still pending share the same work.",
+  "origin": "authored",
+  "source": null
+}

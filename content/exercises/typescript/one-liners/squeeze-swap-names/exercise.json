@@ -1,0 +1,10 @@
+{
+  "title": "Squeeze, swap names",
+  "language": "typescript",
+  "collection": "TS Standard Library: Regex",
+  "order": 30,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

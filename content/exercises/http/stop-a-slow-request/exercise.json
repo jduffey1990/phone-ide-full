@@ -1,0 +1,14 @@
+{
+  "title": "Stop a slow request",
+  "collection": "Resilience",
+  "order": 30,
+  "minutes": 7,
+  "idea": "A timeout that only stops waiting leaves the request running, so giving up means cancelling it and reporting your own deadline as the cause.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "javascript/apis/stop-a-slow-request", "language": "javascript" }
+  ]
+}

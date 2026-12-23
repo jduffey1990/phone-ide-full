@@ -1,0 +1,14 @@
+{
+  "title": "Many ids, one request",
+  "collection": "Requests",
+  "order": 40,
+  "minutes": 4,
+  "idea": "A query string can repeat a key, and a list only becomes repeated keys when the builder is given one pair per value.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "typescript/apis/many-ids-one-request", "language": "typescript" }
+  ]
+}

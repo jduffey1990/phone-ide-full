@@ -1,0 +1,10 @@
+{
+  "title": "Forward async errors",
+  "language": "javascript",
+  "collection": "Errors",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Express 4 ignores the promise a handler returns, so a rejection has to be caught and passed to `next` or it never reaches the error handler.",
+  "origin": "authored",
+  "source": null
+}

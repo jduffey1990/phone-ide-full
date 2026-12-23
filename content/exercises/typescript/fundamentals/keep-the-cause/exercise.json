@@ -1,0 +1,10 @@
+{
+  "title": "Keep the cause",
+  "language": "typescript",
+  "collection": "Errors",
+  "order": 20,
+  "minutes": 3,
+  "idea": "The cause option attaches the original error object to the new one, so the chain of reasons survives a rethrow instead of being flattened into a string.",
+  "origin": "authored",
+  "source": null
+}

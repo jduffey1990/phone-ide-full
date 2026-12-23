@@ -1,0 +1,10 @@
+{
+  "title": "Parse money",
+  "language": "python",
+  "collection": "Cleaning Messy Data",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Real data carries amounts as strings with symbols and commas, so cleaning them and failing soft with None keeps one bad value from stopping a batch.",
+  "origin": "jordan",
+  "source": "imported"
+}

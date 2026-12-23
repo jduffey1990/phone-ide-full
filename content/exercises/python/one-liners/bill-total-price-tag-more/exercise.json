@@ -1,0 +1,10 @@
+{
+  "title": "Bill total, price tag, clean decimal, tax due",
+  "language": "python",
+  "collection": "Python Standard Library: Decimal and Fractions",
+  "order": 30,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

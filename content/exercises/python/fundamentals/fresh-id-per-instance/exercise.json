@@ -1,0 +1,10 @@
+{
+  "title": "Fresh id per instance",
+  "language": "python",
+  "collection": "Dataclasses",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A dataclass field default is evaluated once when the class body runs, while a default factory is called for every new instance.",
+  "origin": "authored",
+  "source": null
+}

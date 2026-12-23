@@ -1,0 +1,10 @@
+{
+  "title": "Money that survives JSON",
+  "language": "javascript",
+  "collection": "JSON and dates",
+  "order": 20,
+  "minutes": 3,
+  "idea": "`JSON.stringify` calls an object's `toJSON` first and serializes whatever it returns, which is how a type controls its own JSON.",
+  "origin": "authored",
+  "source": null
+}

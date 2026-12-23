@@ -1,0 +1,10 @@
+{
+  "title": "Shift a date by N days",
+  "language": "python",
+  "collection": "Dates and Times Drills",
+  "order": 30,
+  "minutes": 6,
+  "idea": "Adding timedelta(days=n) to a date object handles month and year rollover, and a negative n simply walks backwards.",
+  "origin": "jordan",
+  "source": "imported"
+}

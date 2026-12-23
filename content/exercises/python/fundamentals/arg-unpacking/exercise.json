@@ -1,0 +1,10 @@
+{
+  "title": "* and ** unpacking at the CALL site",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 250,
+  "minutes": 5,
+  "idea": "At a call site, * spreads a list into positional arguments and ** spreads a dict into keyword arguments.",
+  "origin": "jordan",
+  "source": "imported"
+}

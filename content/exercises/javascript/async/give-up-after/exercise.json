@@ -1,0 +1,10 @@
+{
+  "title": "Give up after a while",
+  "language": "javascript",
+  "collection": "Control",
+  "order": 10,
+  "minutes": 4,
+  "idea": "`Promise.race` settles with whichever promise settles first, so racing work against a timer turns a hang into an error.",
+  "origin": "authored",
+  "source": null
+}

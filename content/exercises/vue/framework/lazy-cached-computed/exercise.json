@@ -1,0 +1,10 @@
+{
+  "title": "A lazy, cached computed",
+  "language": "javascript",
+  "collection": "Reactivity from scratch",
+  "order": 30,
+  "minutes": 10,
+  "idea": "A computed is an effect that, when a dependency changes, marks itself stale instead of rerunning, and recomputes only on the next read.",
+  "origin": "authored",
+  "source": null
+}

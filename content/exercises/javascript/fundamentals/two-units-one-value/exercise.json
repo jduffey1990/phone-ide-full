@@ -1,0 +1,10 @@
+{
+  "title": "Two units, one stored value",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 40,
+  "minutes": 3,
+  "idea": "A getter and setter pair can present a stored value in another unit, so there is one source of truth instead of two fields to keep in sync.",
+  "origin": "authored",
+  "source": null
+}

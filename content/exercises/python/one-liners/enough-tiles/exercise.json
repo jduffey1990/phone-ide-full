@@ -1,0 +1,10 @@
+{
+  "title": "Enough tiles",
+  "language": "python",
+  "collection": "itertools and collections",
+  "order": 50,
+  "minutes": 2,
+  "idea": "Counters compare as multisets, so one is less than or equal to another when every count fits.",
+  "origin": "authored",
+  "source": null
+}

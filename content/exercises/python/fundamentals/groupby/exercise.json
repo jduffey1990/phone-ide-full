@@ -1,0 +1,10 @@
+{
+  "title": "Itertools.groupby and its \"must be sorted\" gotcha",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 230,
+  "minutes": 5,
+  "idea": "Grouping with itertools.groupby only merges adjacent equal items, so a value that reappears later starts a new run.",
+  "origin": "jordan",
+  "source": "imported"
+}

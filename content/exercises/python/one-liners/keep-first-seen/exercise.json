@@ -1,0 +1,10 @@
+{
+  "title": "Keep first seen",
+  "language": "python",
+  "collection": "Lists",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A dict remembers insertion order, so building one from a list drops repeats and keeps each item where it first appeared.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Parse a string, re-emit it in another format",
+  "language": "python",
+  "collection": "Dates and Times Drills",
+  "order": 10,
+  "minutes": 6,
+  "idea": "Parsing with strptime gives a datetime that strftime can write in any layout, which also zero-pads a date like 3/5/2022.",
+  "origin": "jordan",
+  "source": "imported"
+}

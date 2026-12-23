@@ -1,0 +1,23 @@
+{
+  "title": "Find minimum in rotated sorted array",
+  "collection": "Binary search",
+  "order": 50,
+  "minutes": 10,
+  "idea": "Comparing the middle element with the right end tells which side of the drop the middle is on, so the half without the minimum can be discarded.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/find-min-rotated",
+      "language": "python"
+    }
+  ]
+}

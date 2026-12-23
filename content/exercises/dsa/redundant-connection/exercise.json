@@ -1,0 +1,23 @@
+{
+  "title": "Redundant connection",
+  "collection": "Grids and graphs",
+  "order": 70,
+  "minutes": 12,
+  "idea": "Union-find names each group by a root, so an edge whose two ends already share a root is the one that closes a cycle.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/redundant-connection",
+      "language": "python"
+    }
+  ]
+}

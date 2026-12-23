@@ -1,0 +1,10 @@
+{
+  "title": "Decorator with arguments",
+  "language": "python",
+  "collection": "Functions",
+  "order": 50,
+  "minutes": 7,
+  "idea": "A decorator that takes arguments is a function that returns the decorator, so there are three nested layers: the settings, the function, and the call.",
+  "origin": "authored",
+  "source": null
+}

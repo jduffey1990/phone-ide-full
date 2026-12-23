@@ -1,0 +1,10 @@
+{
+  "title": "Each booking next to its tour's average",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A window function computes over a group of rows but still returns every row, where GROUP BY would collapse them.",
+  "origin": "authored",
+  "source": null
+}

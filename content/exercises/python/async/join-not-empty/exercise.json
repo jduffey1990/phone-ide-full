@@ -1,0 +1,10 @@
+{
+  "title": "Join, not empty",
+  "language": "python",
+  "collection": "Queues",
+  "order": 40,
+  "minutes": 5,
+  "idea": "An empty queue only means every item was taken, while queue.join() waits until each taken item is marked done.",
+  "origin": "authored",
+  "source": null
+}

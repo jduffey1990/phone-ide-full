@@ -1,0 +1,10 @@
+{
+  "title": "Record or not",
+  "language": "javascript",
+  "collection": "Values",
+  "order": 20,
+  "minutes": 2,
+  "idea": "`typeof` answers `\"object\"` for null and for arrays, so a check for a key-value record has to rule both out.",
+  "origin": "authored",
+  "source": null
+}

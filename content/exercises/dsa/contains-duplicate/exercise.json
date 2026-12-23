@@ -1,0 +1,23 @@
+{
+  "title": "Contains duplicate",
+  "collection": "Arrays and hashing",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A set of the values already seen answers \"have I met this one before?\" in constant time, so one pass finds a repeat.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/contains-duplicate",
+      "language": "python"
+    }
+  ]
+}

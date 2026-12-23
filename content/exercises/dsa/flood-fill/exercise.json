@@ -1,0 +1,23 @@
+{
+  "title": "Flood fill",
+  "collection": "Grids and graphs",
+  "order": 10,
+  "minutes": 10,
+  "idea": "A fill spreads only into cells that still hold the original color, so painting a cell is also what marks it visited.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/flood-fill",
+      "language": "python"
+    }
+  ]
+}

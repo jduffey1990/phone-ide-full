@@ -1,0 +1,10 @@
+{
+  "title": "Name your errors",
+  "language": "typescript",
+  "collection": "Errors",
+  "order": 10,
+  "minutes": 3,
+  "idea": "An Error subclass inherits the name \"Error\" unless it sets its own, and name is what String(err) and most logs print.",
+  "origin": "authored",
+  "source": null
+}

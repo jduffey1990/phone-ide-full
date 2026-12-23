@@ -1,0 +1,10 @@
+{
+  "title": "Retry decorator",
+  "language": "python",
+  "collection": "Python Interview Prep",
+  "order": 80,
+  "minutes": 10,
+  "idea": "Retry is a loop with try/except inside, and the last error is re-raised once the attempts run out.",
+  "origin": "jordan",
+  "source": "imported"
+}

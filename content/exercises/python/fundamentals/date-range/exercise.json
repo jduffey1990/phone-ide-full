@@ -1,0 +1,10 @@
+{
+  "title": "Every date from start to end, inclusive",
+  "language": "python",
+  "collection": "Dates and Times Drills",
+  "order": 40,
+  "minutes": 6,
+  "idea": "A while loop that adds timedelta(days=1) until the date passes the end yields every day inclusive, with month boundaries handled by the date object.",
+  "origin": "jordan",
+  "source": "imported"
+}

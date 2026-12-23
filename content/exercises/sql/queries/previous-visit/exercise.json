@@ -1,0 +1,10 @@
+{
+  "title": "Previous visit",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 50,
+  "minutes": 4,
+  "idea": "LAG reads the previous row of the same partition, so each guest's history is compared only with their own.",
+  "origin": "authored",
+  "source": null
+}

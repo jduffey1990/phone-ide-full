@@ -1,0 +1,10 @@
+{
+  "title": "Swap two",
+  "language": "typescript",
+  "collection": "Destructuring",
+  "order": 10,
+  "minutes": 1,
+  "idea": "Destructuring assignment builds the whole right side before it assigns anything, so two slots can trade values without a temporary.",
+  "origin": "authored",
+  "source": null
+}

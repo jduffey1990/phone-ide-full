@@ -1,0 +1,23 @@
+{
+  "title": "Course order",
+  "collection": "Grids and graphs",
+  "order": 80,
+  "minutes": 12,
+  "idea": "Repeatedly taking a course with no unmet prerequisites gives a valid order, and if some courses are never freed, they sit on a cycle.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/course-order",
+      "language": "python"
+    }
+  ]
+}

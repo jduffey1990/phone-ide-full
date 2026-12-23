@@ -1,0 +1,1 @@
+`MakeArgs`: Parameters<typeof makeUser>

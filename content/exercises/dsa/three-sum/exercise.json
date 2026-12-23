@@ -1,0 +1,23 @@
+{
+  "title": "Three sum",
+  "collection": "Two pointers",
+  "order": 30,
+  "minutes": 25,
+  "idea": "Sorting turns each fixed number into a two-pointer pair search and puts equal values side by side, where repeats can be skipped.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/three-sum",
+      "language": "python"
+    }
+  ]
+}

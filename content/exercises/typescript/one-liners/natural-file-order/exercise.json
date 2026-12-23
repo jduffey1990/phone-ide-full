@@ -1,0 +1,10 @@
+{
+  "title": "Natural file order",
+  "language": "typescript",
+  "collection": "Sorting",
+  "order": 20,
+  "minutes": 2,
+  "idea": "A collator with numeric on compares runs of digits as numbers, so file2 sorts before file10.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Read through to Celsius",
+  "language": "typescript",
+  "collection": "Classes",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A getter and setter pair computes on every access, so one stored field stays the single source of truth.",
+  "origin": "authored",
+  "source": null
+}

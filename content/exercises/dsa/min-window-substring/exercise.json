@@ -1,0 +1,23 @@
+{
+  "title": "Minimum window substring",
+  "collection": "Sliding window",
+  "order": 50,
+  "minutes": 20,
+  "idea": "Per-character need counts plus one running total of what is still missing tell in O(1) when the window covers t, so it can shrink from the left the moment it does.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/min-window-substring",
+      "language": "python"
+    }
+  ]
+}

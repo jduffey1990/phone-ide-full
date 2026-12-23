@@ -1,0 +1,10 @@
+{
+  "title": "Infinite Fibonacci generator",
+  "language": "python",
+  "collection": "Python Interview Prep",
+  "order": 70,
+  "minutes": 5,
+  "idea": "Wrapping an infinite generator in itertools.islice takes the first n items and then stops asking, so the endless loop never hangs.",
+  "origin": "jordan",
+  "source": "imported"
+}

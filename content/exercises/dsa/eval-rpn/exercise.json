@@ -1,0 +1,23 @@
+{
+  "title": "Evaluate reverse Polish notation",
+  "collection": "Stacks",
+  "order": 30,
+  "minutes": 10,
+  "idea": "An operator applies to the two most recent values on a stack, and the first one popped is the right-hand operand.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/eval-rpn",
+      "language": "python"
+    }
+  ]
+}

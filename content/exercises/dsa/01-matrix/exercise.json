@@ -1,0 +1,23 @@
+{
+  "title": "01 matrix",
+  "collection": "Grids and graphs",
+  "order": 50,
+  "minutes": 15,
+  "idea": "Searching outward from every 0 at once reaches each cell first along its shortest route, so one pass fills in every distance.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/01-matrix",
+      "language": "python"
+    }
+  ]
+}

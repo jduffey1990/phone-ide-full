@@ -1,0 +1,10 @@
+{
+  "title": "Copy only what changed",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 10,
+  "minutes": 5,
+  "idea": "An immutable update copies only the objects on the path to the change, so everything untouched keeps its identity.",
+  "origin": "authored",
+  "source": null
+}

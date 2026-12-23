@@ -1,0 +1,10 @@
+{
+  "title": "Compare shirt sizes",
+  "language": "python",
+  "collection": "Classes",
+  "order": 40,
+  "minutes": 3,
+  "idea": "Given __eq__ and one ordering method, a class decorator from functools fills in the other comparisons, while Python on its own only reflects < into >.",
+  "origin": "authored",
+  "source": null
+}

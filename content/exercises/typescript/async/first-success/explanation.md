@@ -1,0 +1,1 @@
+`firstSuccess`: Promise.any(tasks)

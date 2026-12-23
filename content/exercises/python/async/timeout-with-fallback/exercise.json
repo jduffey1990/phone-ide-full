@@ -1,0 +1,10 @@
+{
+  "title": "Timeout with a fallback",
+  "language": "python",
+  "collection": "Timeouts and cancellation",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A timeout cancels the slow call and raises TimeoutError, and that is the only error the fallback should catch.",
+  "origin": "authored",
+  "source": null
+}

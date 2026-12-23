@@ -1,0 +1,10 @@
+{
+  "title": "Count timestamps per YYYY-MM  (the SQL problem, in Python)",
+  "language": "python",
+  "collection": "Dates and Times Drills",
+  "order": 50,
+  "minutes": 6,
+  "idea": "Parsing with strptime gives a datetime, so strftime can format just the year and month as a grouping key.",
+  "origin": "jordan",
+  "source": "imported"
+}

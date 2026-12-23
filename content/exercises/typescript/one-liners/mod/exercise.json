@@ -1,0 +1,10 @@
+{
+  "title": "Mod",
+  "language": "typescript",
+  "collection": "TS Standard Library: Math",
+  "order": 140,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

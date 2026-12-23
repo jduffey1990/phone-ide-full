@@ -1,0 +1,10 @@
+{
+  "title": "Close the generator",
+  "language": "python",
+  "collection": "Async for and async with",
+  "order": 30,
+  "minutes": 4,
+  "idea": "Breaking out of async for leaves the generator suspended with its cleanup pending, and aclosing runs that cleanup right away.",
+  "origin": "authored",
+  "source": null
+}

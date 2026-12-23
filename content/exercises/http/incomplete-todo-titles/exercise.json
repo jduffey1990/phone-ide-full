@@ -1,0 +1,23 @@
+{
+  "title": "Titles of the unfinished todos",
+  "collection": "JSONPlaceholder client",
+  "order": 60,
+  "minutes": 4,
+  "idea": "Dropping records comes before picking a field from them, so a completed todo never reaches the output.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/incomplete-todo-titles",
+      "language": "python"
+    }
+  ]
+}

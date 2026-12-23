@@ -1,0 +1,10 @@
+{
+  "title": "Borrow a method",
+  "language": "javascript",
+  "collection": "Functions and this",
+  "order": 30,
+  "minutes": 3,
+  "idea": "`call` runs a function with a `this` you choose, so a method can be borrowed from a prototype the object does not inherit from.",
+  "origin": "authored",
+  "source": null
+}

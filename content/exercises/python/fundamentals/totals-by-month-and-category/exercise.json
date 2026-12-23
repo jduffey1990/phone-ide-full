@@ -1,0 +1,10 @@
+{
+  "title": "Totals by month and category",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 30,
+  "minutes": 5,
+  "idea": "A defaultdict whose factory is a lambda returning another defaultdict builds two levels of dict without any setup.",
+  "origin": "jordan",
+  "source": "imported"
+}

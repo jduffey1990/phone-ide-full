@@ -1,0 +1,10 @@
+{
+  "title": "Read a CSV file into a list of dicts (from a file object)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 300,
+  "minutes": 5,
+  "idea": "Passing an open file to csv.DictReader pairs the header with every row, giving one dict per row with all values still strings.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Parse timestamps in two formats",
+  "language": "python",
+  "collection": "Cleaning Messy Data",
+  "order": 20,
+  "minutes": 6,
+  "idea": "A separate try block per format lets each parse attempt fail quietly, so the first format that parses wins and None means none did.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "F-string alignment & number formatting",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 170,
+  "minutes": 5,
+  "idea": "In an f-string, :<8 and :>7 set a field's alignment and width, and .2f fixes the price to two decimals.",
+  "origin": "jordan",
+  "source": "imported"
+}

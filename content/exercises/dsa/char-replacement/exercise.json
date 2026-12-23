@@ -1,0 +1,23 @@
+{
+  "title": "Longest repeating character replacement",
+  "collection": "Sliding window",
+  "order": 40,
+  "minutes": 15,
+  "idea": "A window can be made uniform when its length minus the count of its most common letter is at most k, because that difference is exactly the number of letters to replace.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/char-replacement",
+      "language": "python"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Roll die, random between, pick",
+  "language": "typescript",
+  "collection": "TS Standard Library: Math",
+  "order": 120,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

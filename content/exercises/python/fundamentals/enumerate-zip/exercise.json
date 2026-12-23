@@ -1,0 +1,10 @@
+{
+  "title": "Enumerate() + zip()",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 60,
+  "minutes": 5,
+  "idea": "Wrapping zip in enumerate with start=1 pairs the two lists and numbers them from 1, with no index or counter.",
+  "origin": "jordan",
+  "source": "imported"
+}

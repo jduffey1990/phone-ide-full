@@ -1,0 +1,23 @@
+{
+  "title": "Max area of island",
+  "collection": "Grids and graphs",
+  "order": 30,
+  "minutes": 10,
+  "idea": "A flood can hand back a number: each cell answers one plus whatever its four neighbors answer, which adds up to the island's area.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/max-area-island",
+      "language": "python"
+    }
+  ]
+}

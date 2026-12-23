@@ -1,0 +1,10 @@
+{
+  "title": "Priciest in the category",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 70,
+  "minutes": 4,
+  "idea": "The default window frame ends at the current row, so LAST_VALUE sees the current row as the last one unless the frame is widened.",
+  "origin": "authored",
+  "source": null
+}

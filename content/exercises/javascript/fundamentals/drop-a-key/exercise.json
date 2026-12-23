@@ -1,0 +1,10 @@
+{
+  "title": "Drop a key, keep the original",
+  "language": "javascript",
+  "collection": "Copying",
+  "order": 30,
+  "minutes": 2,
+  "idea": "Rest in object destructuring gathers the remaining own properties into a new object, which removes a key without touching the source.",
+  "origin": "authored",
+  "source": null
+}

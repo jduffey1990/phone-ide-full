@@ -1,0 +1,10 @@
+{
+  "title": "A regex that flips",
+  "language": "typescript",
+  "collection": "Regex",
+  "order": 20,
+  "minutes": 2,
+  "idea": "A regex with the g flag keeps lastIndex between test calls, so a shared one gives alternating answers for the same input.",
+  "origin": "authored",
+  "source": null
+}

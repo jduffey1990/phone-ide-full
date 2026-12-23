@@ -1,0 +1,27 @@
+{
+  "title": "Reverse words",
+  "collection": "Strings and simulation",
+  "order": 10,
+  "minutes": 5,
+  "idea": "Splitting on runs of spaces instead of on every single space is what keeps empty strings out of the list of words.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/reverse-words",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/reverse-words",
+      "language": "typescript"
+    }
+  ]
+}

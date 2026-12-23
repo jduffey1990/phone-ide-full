@@ -1,0 +1,10 @@
+{
+  "title": "Wait for a pause",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 30,
+  "minutes": 6,
+  "idea": "A debounce cancels the pending timer on every call, so only the last call in a burst runs, after a quiet period.",
+  "origin": "authored",
+  "source": null
+}

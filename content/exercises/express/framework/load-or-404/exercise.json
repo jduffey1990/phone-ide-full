@@ -1,0 +1,10 @@
+{
+  "title": "Load it or 404",
+  "language": "javascript",
+  "collection": "How Express dispatches",
+  "order": 30,
+  "minutes": 5,
+  "idea": "A param loader has three outcomes, found, not found, and failed, and only not found is a 404.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Price rank without gaps",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 20,
+  "minutes": 3,
+  "idea": "ROW_NUMBER, RANK, and DENSE_RANK agree until two rows tie, and only DENSE_RANK keeps counting without a gap after a tie.",
+  "origin": "authored",
+  "source": null
+}

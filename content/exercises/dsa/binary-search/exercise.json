@@ -1,0 +1,31 @@
+{
+  "title": "Binary search",
+  "collection": "Binary search",
+  "order": 10,
+  "minutes": 6,
+  "idea": "Comparing the target with the middle element rules out half of a sorted range, so the range shrinks to nothing in about log2(n) steps.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/binary-search",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/binary-search-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/binary-search",
+      "language": "typescript"
+    }
+  ]
+}

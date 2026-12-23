@@ -1,0 +1,10 @@
+{
+  "title": "Key by identity",
+  "language": "vue",
+  "collection": "Components (self-check)",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Vue reuses the element whose key matches, so a key must name the item, not its position.",
+  "origin": "authored",
+  "source": null
+}

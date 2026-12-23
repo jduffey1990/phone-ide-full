@@ -1,0 +1,10 @@
+{
+  "title": "Refill the free slot",
+  "language": "python",
+  "collection": "Bounded concurrency",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Processing in fixed chunks leaves slots idle while the slowest call in each chunk finishes; a shared limit starts the next call the moment any slot frees up.",
+  "origin": "authored",
+  "source": null
+}

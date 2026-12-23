@@ -1,0 +1,10 @@
+{
+  "title": "Curry until full",
+  "language": "javascript",
+  "collection": "Functions",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A curried function collects arguments until it has as many as the original declares, then calls it.",
+  "origin": "authored",
+  "source": null
+}

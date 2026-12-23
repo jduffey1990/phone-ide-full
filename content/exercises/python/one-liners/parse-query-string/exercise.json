@@ -1,0 +1,10 @@
+{
+  "title": "Parse a query string",
+  "language": "python",
+  "collection": "Comprehensions",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Splitting on the first separator always into three parts means every piece unpacks cleanly, even the ones that have no separator.",
+  "origin": "authored",
+  "source": null
+}

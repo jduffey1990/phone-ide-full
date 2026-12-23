@@ -1,0 +1,10 @@
+{
+  "title": "Divmod() + zero-padded f-string formatting",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 90,
+  "minutes": 5,
+  "idea": "One divmod call returns both quotient and remainder, and :02d in an f-string zero-pads the minutes and seconds.",
+  "origin": "jordan",
+  "source": "imported"
+}

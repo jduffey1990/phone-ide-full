@@ -1,0 +1,10 @@
+{
+  "title": "Minutes across zones",
+  "language": "python",
+  "collection": "Text, time and money",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Datetimes that carry a UTC offset subtract in absolute time, while dropping the offset compares wall clocks from different places.",
+  "origin": "authored",
+  "source": null
+}

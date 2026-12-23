@@ -1,0 +1,35 @@
+{
+  "title": "Number of islands",
+  "collection": "Grids and graphs",
+  "order": 20,
+  "minutes": 12,
+  "idea": "Each land cell not yet visited starts a new island, and flooding out from it marks the whole island so it is counted once.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/num-islands-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/num-islands",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/num-islands-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/num-islands",
+      "language": "typescript"
+    }
+  ]
+}

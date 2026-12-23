@@ -1,0 +1,10 @@
+{
+  "title": "Orders per month",
+  "language": "sql",
+  "collection": "Dates and strings",
+  "order": 20,
+  "minutes": 2,
+  "idea": "A month bucket has to include the year, or the same month of different years lands in one group.",
+  "origin": "authored",
+  "source": null
+}

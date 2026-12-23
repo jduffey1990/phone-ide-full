@@ -1,0 +1,1 @@
+`StatusName`: keyof typeof STATUS

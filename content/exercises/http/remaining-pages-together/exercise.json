@@ -1,0 +1,14 @@
+{
+  "title": "Remaining pages together",
+  "collection": "Concurrency",
+  "order": 40,
+  "minutes": 7,
+  "idea": "Once the first page reveals the total count, every other page's offset is known, so the rest can be fetched at the same time.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/remaining-pages-together", "language": "python" }
+  ]
+}

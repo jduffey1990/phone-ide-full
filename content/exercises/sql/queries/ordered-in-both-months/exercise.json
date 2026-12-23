@@ -1,0 +1,10 @@
+{
+  "title": "Ordered in both months",
+  "language": "sql",
+  "collection": "Set operations",
+  "order": 30,
+  "minutes": 3,
+  "idea": "INTERSECT keeps only the rows present in both results, which answers \"in both\" without grouping.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Nested lookup with null",
+  "language": "python",
+  "collection": "Dicts",
+  "order": 40,
+  "minutes": 2,
+  "idea": "A lookup default only applies when the key is missing, not when the key holds None.",
+  "origin": "authored",
+  "source": null
+}

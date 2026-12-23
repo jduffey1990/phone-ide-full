@@ -1,0 +1,10 @@
+{
+  "title": "Nested defaultdict (the deeper lambda one)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Making the outer factory a lambda that returns a new defaultdict(int) gives every day its own inner counter, so totals[day][tour] += pax just works.",
+  "origin": "jordan",
+  "source": "imported"
+}

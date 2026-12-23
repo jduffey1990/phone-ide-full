@@ -1,0 +1,10 @@
+{
+  "title": "Normalize a URL",
+  "language": "python",
+  "collection": "Cleaning Messy Data",
+  "order": 50,
+  "minutes": 5,
+  "idea": "Adding a missing scheme before urlparse lets it split off the host, and rebuilding from scheme, netloc and path drops the rest.",
+  "origin": "jordan",
+  "source": "imported"
+}

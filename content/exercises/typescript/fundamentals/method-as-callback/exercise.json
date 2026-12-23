@@ -1,0 +1,10 @@
+{
+  "title": "Method as a callback",
+  "language": "typescript",
+  "collection": "Closures and this",
+  "order": 30,
+  "minutes": 2,
+  "idea": "this is decided at the call site, so a method handed off as a callback loses its object unless it is bound or an arrow field.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Report every problem",
+  "language": "javascript",
+  "collection": "Validation",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A validator that collects every problem before answering lets the client fix the whole form in one round trip.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,6 @@
+def shuffle_in_place(arr):
+    ...
+
+
+def random_sample(arr, k):
+    ...

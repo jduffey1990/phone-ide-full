@@ -1,0 +1,10 @@
+{
+  "title": "In both lists",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 90,
+  "minutes": 3,
+  "idea": "Sets do both halves of an intersection: one drops repeats from the first list, the other answers membership in constant time.",
+  "origin": "authored",
+  "source": null
+}

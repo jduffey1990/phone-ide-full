@@ -1,0 +1,10 @@
+{
+  "title": "Replay the first answer",
+  "language": "javascript",
+  "collection": "HTTP semantics",
+  "order": 10,
+  "minutes": 7,
+  "idea": "Saving the first response under the client's Idempotency-Key and replaying it for repeats makes a retried POST safe to send twice.",
+  "origin": "authored",
+  "source": null
+}

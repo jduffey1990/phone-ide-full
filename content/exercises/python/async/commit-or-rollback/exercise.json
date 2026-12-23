@@ -1,0 +1,10 @@
+{
+  "title": "Commit or roll back",
+  "language": "python",
+  "collection": "Async for and async with",
+  "order": 20,
+  "minutes": 5,
+  "idea": "In a context manager generator, an error in the with block is raised at the yield, and cancellation is a BaseException that except Exception misses.",
+  "origin": "authored",
+  "source": null
+}

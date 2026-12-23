@@ -1,0 +1,10 @@
+{
+  "title": "All or nothing",
+  "language": "python",
+  "collection": "Errors",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Plain gather raises the first error but leaves its siblings running, while a TaskGroup cancels them and waits before the error comes out.",
+  "origin": "authored",
+  "source": null
+}

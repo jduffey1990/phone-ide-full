@@ -1,0 +1,10 @@
+{
+  "title": "Forget old dependencies",
+  "language": "javascript",
+  "collection": "Reactivity from scratch",
+  "order": 20,
+  "minutes": 8,
+  "idea": "Dependencies are collected fresh on every run, so an effect has to unsubscribe from all of them before it runs again.",
+  "origin": "authored",
+  "source": null
+}

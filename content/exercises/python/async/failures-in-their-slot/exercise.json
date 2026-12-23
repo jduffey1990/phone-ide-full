@@ -1,0 +1,10 @@
+{
+  "title": "Failures in their slot",
+  "language": "python",
+  "collection": "Errors",
+  "order": 10,
+  "minutes": 5,
+  "idea": "gather with return_exceptions=True puts each exception in its result slot instead of raising the first one, so one failure does not hide the rest.",
+  "origin": "authored",
+  "source": null
+}

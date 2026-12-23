@@ -1,0 +1,10 @@
+{
+  "title": "Moving sum",
+  "language": "python",
+  "collection": "Lists",
+  "order": 50,
+  "minutes": 3,
+  "idea": "A list of length n has n - k + 1 full windows of size k, and a range over a negative count is simply empty.",
+  "origin": "authored",
+  "source": null
+}

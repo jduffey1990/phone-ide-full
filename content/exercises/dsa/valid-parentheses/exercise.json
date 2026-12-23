@@ -1,0 +1,43 @@
+{
+  "title": "Valid parentheses",
+  "collection": "Stacks",
+  "order": 10,
+  "minutes": 8,
+  "idea": "A stack pairs each closer with the most recent unmatched opener, so the string is valid only if every pop matches and nothing is left at the end.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/valid-parentheses-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/valid-parentheses",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/valid-brackets",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/valid-brackets",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/dsa/valid-brackets",
+      "language": "javascript"
+    }
+  ]
+}

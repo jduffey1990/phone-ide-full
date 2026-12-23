@@ -1,0 +1,10 @@
+{
+  "title": "List & dict destructuring (unpacking)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Star-unpacking splits the name from a list of scores, and spreading defaults first into a new dict lets the computed keys override them.",
+  "origin": "jordan",
+  "source": "imported"
+}

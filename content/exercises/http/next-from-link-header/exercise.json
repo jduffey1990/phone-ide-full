@@ -1,0 +1,14 @@
+{
+  "title": "Next from the Link header",
+  "collection": "Pagination",
+  "order": 30,
+  "minutes": 6,
+  "idea": "A Link header is a list of <url>; rel pairs, and splitting it on commas breaks the moment a URL contains one.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/next-from-link-header", "language": "python" }
+  ]
+}

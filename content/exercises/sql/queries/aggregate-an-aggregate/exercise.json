@@ -1,0 +1,10 @@
+{
+  "title": "Above-average customers",
+  "language": "sql",
+  "collection": "Subqueries and CTEs",
+  "order": 40,
+  "minutes": 5,
+  "idea": "A CTE gives an intermediate result a name, which lets you aggregate over something that is already an aggregate.",
+  "origin": "authored",
+  "source": null
+}

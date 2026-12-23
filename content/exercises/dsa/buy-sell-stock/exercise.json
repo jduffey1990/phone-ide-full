@@ -1,0 +1,31 @@
+{
+  "title": "Best time to buy and sell stock",
+  "collection": "Sliding window",
+  "order": 10,
+  "minutes": 6,
+  "idea": "Carrying the lowest price seen so far turns each day's best sale into one subtraction, so a single pass finds the answer.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/buy-sell-stock",
+      "language": "python"
+    },
+    {
+      "id": "javascript/dsa/max-stock-profit",
+      "language": "javascript"
+    }
+  ]
+}

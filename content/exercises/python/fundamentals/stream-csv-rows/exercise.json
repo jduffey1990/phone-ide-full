@@ -1,0 +1,10 @@
+{
+  "title": "Stream a CSV row by row",
+  "language": "python",
+  "collection": "Python Interview Prep",
+  "order": 60,
+  "minutes": 7,
+  "idea": "A generator over an iterator never holds more than one row at a time.",
+  "origin": "jordan",
+  "source": "imported"
+}

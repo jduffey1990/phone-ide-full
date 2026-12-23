@@ -1,0 +1,10 @@
+{
+  "title": "Exit without swallowing",
+  "language": "python",
+  "collection": "Errors and cleanup",
+  "order": 30,
+  "minutes": 4,
+  "idea": "A truthy return value from __exit__ tells Python the exception was handled, so a context manager that only cleans up must return a falsy value.",
+  "origin": "authored",
+  "source": null
+}

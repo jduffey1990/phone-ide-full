@@ -1,0 +1,10 @@
+{
+  "title": "Merge without mutating",
+  "language": "python",
+  "collection": "Dicts",
+  "order": 50,
+  "minutes": 1,
+  "idea": "The dict union operator builds a new dict in which the right-hand side wins on shared keys, leaving both inputs untouched.",
+  "origin": "authored",
+  "source": null
+}

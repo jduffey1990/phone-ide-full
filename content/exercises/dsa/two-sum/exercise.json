@@ -1,0 +1,43 @@
+{
+  "title": "Two sum",
+  "collection": "Arrays and hashing",
+  "order": 10,
+  "minutes": 8,
+  "idea": "A map from each value already seen to its index finds the partner in one pass, and looking before storing stops a number pairing with itself.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/two-sum-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/two-sum",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/two-sum-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/two-sum",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/dsa/two-sum",
+      "language": "javascript"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "One key per response",
+  "language": "python",
+  "collection": "Middleware and permissions",
+  "order": 40,
+  "minutes": 6,
+  "idea": "A cache key is a canonical, unambiguous encoding of every input the response depends on.",
+  "origin": "authored",
+  "source": null
+}

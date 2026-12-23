@@ -1,0 +1,10 @@
+{
+  "title": "Page window",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 20,
+  "minutes": 6,
+  "idea": "Pagination state is derived from total, page size, and a requested page, which must be clamped because the total can shrink under it.",
+  "origin": "authored",
+  "source": null
+}

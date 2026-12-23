@@ -1,0 +1,10 @@
+{
+  "title": "Unknown or forbidden",
+  "language": "javascript",
+  "collection": "Auth",
+  "order": 20,
+  "minutes": 3,
+  "idea": "401 means the server does not know who you are and 403 means it knows and the answer is no, so a role check has to tell the two apart.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Min stack",
+  "collection": "Stacks",
+  "order": 20,
+  "minutes": 10,
+  "idea": "Storing the running minimum beside every pushed value means a pop restores the previous minimum without any scan.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/min-stack",
+      "language": "python"
+    }
+  ]
+}

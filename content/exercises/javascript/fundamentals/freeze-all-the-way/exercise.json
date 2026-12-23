@@ -1,0 +1,10 @@
+{
+  "title": "Freeze all the way down",
+  "language": "javascript",
+  "collection": "Copying",
+  "order": 20,
+  "minutes": 4,
+  "idea": "`Object.freeze` locks only the object's own properties, so nested objects stay writable until you freeze them too.",
+  "origin": "authored",
+  "source": null
+}

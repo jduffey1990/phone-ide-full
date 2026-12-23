@@ -1,0 +1,1 @@
+`biggest`: Math.max(...nums)

@@ -1,0 +1,6 @@
+def collapse_spaces(s):
+    ...
+
+
+def collapse_spaces_no_regex(s):
+    ...

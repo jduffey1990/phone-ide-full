@@ -1,0 +1,10 @@
+{
+  "title": "Two counts multiply",
+  "language": "python",
+  "collection": "Models and querysets (self-check)",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Two Count annotations over different reverse relations share one joined row set, so each count is multiplied by the other.",
+  "origin": "authored",
+  "source": null
+}

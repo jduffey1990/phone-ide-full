@@ -1,0 +1,10 @@
+{
+  "title": "Items and shipping",
+  "language": "sql",
+  "collection": "Joins",
+  "order": 60,
+  "minutes": 6,
+  "idea": "Joining a parent to its child rows repeats the parent once per child, so a parent column summed after the join is counted once per child.",
+  "origin": "authored",
+  "source": null
+}

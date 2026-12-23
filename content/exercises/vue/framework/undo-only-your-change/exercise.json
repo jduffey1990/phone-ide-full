@@ -1,0 +1,10 @@
+{
+  "title": "Undo only your change",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 50,
+  "minutes": 6,
+  "idea": "Rolling back an optimistic update by restoring a snapshot also erases every change made after the snapshot was taken.",
+  "origin": "authored",
+  "source": null
+}

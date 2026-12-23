@@ -1,0 +1,10 @@
+{
+  "title": "The same weekday everywhere",
+  "language": "javascript",
+  "collection": "JSON and dates",
+  "order": 40,
+  "minutes": 3,
+  "idea": "A date-only ISO string parses as midnight UTC, so reading it back with local-time getters can land on the day before.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,6 @@
+def first_or_default(iterable, default):
+    ...
+
+
+def chain_two(a, b):
+    ...

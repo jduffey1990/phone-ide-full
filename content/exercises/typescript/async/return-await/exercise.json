@@ -1,0 +1,10 @@
+{
+  "title": "Return await",
+  "language": "typescript",
+  "collection": "Promises",
+  "order": 20,
+  "minutes": 2,
+  "idea": "try/catch only sees a rejection that is awaited inside the try, so returning a pending promise lets its failure slip past the catch.",
+  "origin": "authored",
+  "source": null
+}

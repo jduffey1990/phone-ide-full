@@ -1,0 +1,15 @@
+{
+  "title": "Fetch each author once",
+  "collection": "Concurrency",
+  "order": 30,
+  "minutes": 6,
+  "idea": "Collecting the distinct foreign keys first turns one request per row into one request per distinct key.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/fetch-each-author-once", "language": "python" },
+    { "id": "typescript/apis/authors-without-n-plus-one", "language": "typescript" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Value in, event out",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 80,
+  "minutes": 6,
+  "idea": "A v-model component never changes the value it was given: it reads the current prop and emits a replacement.",
+  "origin": "authored",
+  "source": null
+}

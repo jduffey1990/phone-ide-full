@@ -1,0 +1,10 @@
+{
+  "title": "ETag and 304",
+  "language": "javascript",
+  "collection": "HTTP semantics",
+  "order": 30,
+  "minutes": 6,
+  "idea": "A conditional GET checks the current ETag against every tag in If-None-Match, comparing weakly, and a match gets a bodiless 304 instead of the data.",
+  "origin": "authored",
+  "source": null
+}

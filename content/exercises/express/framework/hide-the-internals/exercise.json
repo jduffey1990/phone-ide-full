@@ -1,0 +1,10 @@
+{
+  "title": "Hide the internals",
+  "language": "javascript",
+  "collection": "Errors",
+  "order": 30,
+  "minutes": 5,
+  "idea": "A 5xx response says only that something broke, plus an id to find it in the logs, because the error's message and stack describe your internals rather than the client's mistake.",
+  "origin": "authored",
+  "source": null
+}

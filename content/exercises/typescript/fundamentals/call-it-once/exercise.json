@@ -1,0 +1,10 @@
+{
+  "title": "Call it once",
+  "language": "typescript",
+  "collection": "Closures and this",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A closure that remembers whether it ran needs its own flag, because the result itself can be undefined.",
+  "origin": "authored",
+  "source": null
+}

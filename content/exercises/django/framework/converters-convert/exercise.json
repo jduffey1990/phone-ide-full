@@ -1,0 +1,10 @@
+{
+  "title": "Converters convert",
+  "language": "python",
+  "collection": "Requests and views",
+  "order": 40,
+  "minutes": 8,
+  "idea": "A path converter both matches a segment and converts it, so the view receives an int rather than the text of the URL.",
+  "origin": "authored",
+  "source": null
+}

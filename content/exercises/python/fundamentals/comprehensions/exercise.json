@@ -1,0 +1,10 @@
+{
+  "title": "Dict comprehension with filter + transform",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 50,
+  "minutes": 5,
+  "idea": "A dict comprehension with an if clause filters and transforms in one expression, so inactive users never become keys.",
+  "origin": "jordan",
+  "source": "imported"
+}

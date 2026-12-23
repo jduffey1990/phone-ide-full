@@ -1,0 +1,27 @@
+{
+  "title": "Ways to climb",
+  "collection": "Dynamic programming",
+  "order": 10,
+  "minutes": 4,
+  "idea": "The ways to reach a step are the ways to reach the two steps below it, so two running values carry the whole count.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/ways-to-climb",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/count-steps",
+      "language": "typescript"
+    }
+  ]
+}

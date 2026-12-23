@@ -1,0 +1,10 @@
+{
+  "title": "Failing",
+  "language": "typescript",
+  "collection": "TS Standard Library: Promises and Timers",
+  "order": 30,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

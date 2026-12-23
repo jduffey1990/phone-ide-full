@@ -1,0 +1,10 @@
+{
+  "title": "Propagate the request id",
+  "language": "javascript",
+  "collection": "Middleware",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Reusing a caller's request id ties logs across services together, but only after checking it, because the header is attacker-controlled text headed for your logs.",
+  "origin": "authored",
+  "source": null
+}

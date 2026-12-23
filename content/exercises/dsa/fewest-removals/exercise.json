@@ -1,0 +1,23 @@
+{
+  "title": "Fewest removals",
+  "collection": "Intervals",
+  "order": 40,
+  "minutes": 7,
+  "idea": "Keeping the interval that ends earliest leaves the most room for the rest, so sorting by end makes the greedy choice safe.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/fewest-removals",
+      "language": "python"
+    }
+  ]
+}

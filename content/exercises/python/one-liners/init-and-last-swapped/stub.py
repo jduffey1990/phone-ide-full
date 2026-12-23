@@ -1,0 +1,6 @@
+def init_and_last(arr):
+    ...
+
+
+def swapped(a, b):
+    ...

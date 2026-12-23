@@ -1,0 +1,10 @@
+{
+  "title": "Bookings per day, every day",
+  "language": "sql",
+  "collection": "Subqueries and CTEs",
+  "order": 60,
+  "minutes": 6,
+  "idea": "A query can only group rows that exist, so empty days have to be generated before they can be counted.",
+  "origin": "authored",
+  "source": null
+}

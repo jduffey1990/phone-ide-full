@@ -1,0 +1,23 @@
+{
+  "title": "Caesar cipher",
+  "collection": "Strings and simulation",
+  "order": 30,
+  "minutes": 10,
+  "idea": "A letter is shifted as a position from 0 to 25, and the shift has to be reduced to a non-negative remainder first or a negative shift walks out of the alphabet.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "typescript/dsa/caesar-cipher",
+      "language": "typescript"
+    }
+  ]
+}

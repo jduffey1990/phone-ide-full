@@ -1,0 +1,2 @@
+async function* allItems(fetchPage) {
+}

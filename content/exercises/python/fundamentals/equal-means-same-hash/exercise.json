@@ -1,0 +1,10 @@
+{
+  "title": "Equal means same hash",
+  "language": "python",
+  "collection": "Classes",
+  "order": 30,
+  "minutes": 4,
+  "idea": "Defining __eq__ removes the inherited hash, and any replacement must give equal objects equal hashes, so it has to hash exactly what __eq__ compares.",
+  "origin": "authored",
+  "source": null
+}

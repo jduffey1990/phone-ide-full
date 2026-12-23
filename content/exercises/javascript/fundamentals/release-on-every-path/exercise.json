@@ -1,0 +1,10 @@
+{
+  "title": "Release on every path",
+  "language": "javascript",
+  "collection": "Errors",
+  "order": 10,
+  "minutes": 3,
+  "idea": "`finally` runs on every way out of a `try`, a throw included, so cleanup belongs there.",
+  "origin": "authored",
+  "source": null
+}

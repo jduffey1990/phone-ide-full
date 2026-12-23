@@ -1,0 +1,23 @@
+{
+  "title": "Free slots",
+  "collection": "Intervals",
+  "order": 50,
+  "minutes": 7,
+  "idea": "Sorting by start and carrying the furthest end seen so far turns overlapping, nested and touching meetings into one sweep, with the gaps falling out between them.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "typescript/dsa/free-slots",
+      "language": "typescript"
+    }
+  ]
+}

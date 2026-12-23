@@ -1,0 +1,10 @@
+{
+  "title": "Sort a dict by its VALUES",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 140,
+  "minutes": 5,
+  "idea": "Sorting d.items() by negated value and then key ranks scores high to low with alphabetical ties, and a comprehension keeps only the names.",
+  "origin": "jordan",
+  "source": "imported"
+}

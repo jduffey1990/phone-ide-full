@@ -1,0 +1,10 @@
+{
+  "title": "Seats sold so far",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 40,
+  "minutes": 4,
+  "idea": "With ORDER BY in OVER the default frame runs to the current row's last peer, so rows that tie on the sort key share one running total.",
+  "origin": "authored",
+  "source": null
+}

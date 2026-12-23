@@ -1,0 +1,10 @@
+{
+  "title": "Pick keys",
+  "language": "typescript",
+  "collection": "Generics",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A pick should copy only keys the object really has, so an absent field stays absent instead of turning into a key holding undefined.",
+  "origin": "authored",
+  "source": null
+}

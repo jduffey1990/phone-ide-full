@@ -1,0 +1,10 @@
+{
+  "title": "Raise value error, int or default, error message",
+  "language": "python",
+  "collection": "Python Vocabulary: Exceptions",
+  "order": 10,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

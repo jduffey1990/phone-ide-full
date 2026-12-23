@@ -1,0 +1,10 @@
+{
+  "title": "High water mark",
+  "language": "python",
+  "collection": "itertools and collections",
+  "order": 30,
+  "minutes": 2,
+  "idea": "A running fold takes any two-argument function, so a running maximum is the same tool as a running sum.",
+  "origin": "authored",
+  "source": null
+}

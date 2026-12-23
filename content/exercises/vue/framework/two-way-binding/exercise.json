@@ -1,0 +1,10 @@
+{
+  "title": "Two-way binding",
+  "language": "vue",
+  "collection": "Components (self-check)",
+  "order": 20,
+  "minutes": 4,
+  "idea": "v-model on a component is a prop plus an update event, and a model ref wraps the pair so assigning to it asks the parent.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "First order per customer",
+  "language": "python",
+  "collection": "Dicts",
+  "order": 20,
+  "minutes": 2,
+  "idea": "In a dict comprehension the last write to a key wins, so walking the list backwards keeps the first occurrence.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "February's orders",
+  "language": "sql",
+  "collection": "Dates and strings",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A range of the form start <= t < next start covers a whole period at any time of day, where BETWEEN with the last day misses that day's later hours.",
+  "origin": "authored",
+  "source": null
+}

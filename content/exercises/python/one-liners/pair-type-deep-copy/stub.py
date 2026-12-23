@@ -1,0 +1,6 @@
+def pair_type():
+    ...
+
+
+def deep_copy(nested):
+    ...

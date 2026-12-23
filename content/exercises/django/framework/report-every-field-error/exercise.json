@@ -1,0 +1,10 @@
+{
+  "title": "Report every field error",
+  "language": "python",
+  "collection": "Requests and views",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Validation checks every field before reporting, so the client can fix the whole form in one round trip.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Sleep",
+  "language": "typescript",
+  "collection": "TS Standard Library: Promises and Timers",
+  "order": 10,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

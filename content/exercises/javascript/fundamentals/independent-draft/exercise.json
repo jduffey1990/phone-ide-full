@@ -1,0 +1,10 @@
+{
+  "title": "An independent draft",
+  "language": "javascript",
+  "collection": "Copying",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Spread copies only the top level and leaves nested objects shared, so a fully independent copy needs a deep clone that also keeps types like Date.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Login streaks",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 90,
+  "minutes": 8,
+  "idea": "Within a run of consecutive days, the date minus its row number is constant, so that difference labels each run.",
+  "origin": "authored",
+  "source": null
+}

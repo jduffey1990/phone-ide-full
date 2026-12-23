@@ -1,0 +1,10 @@
+{
+  "title": "Pop largest",
+  "language": "python",
+  "collection": "Python Standard Library: Heapq and Bisect",
+  "order": 60,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

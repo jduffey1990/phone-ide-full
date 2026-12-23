@@ -1,0 +1,10 @@
+{
+  "title": "Every tour, every day",
+  "language": "sql",
+  "collection": "Reporting",
+  "order": 20,
+  "minutes": 5,
+  "idea": "To report combinations that never happened, build every combination first and left-join the facts onto it.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Route a command",
+  "language": "python",
+  "collection": "Language features",
+  "order": 20,
+  "minutes": 5,
+  "idea": "A sequence pattern checks the length and the literal parts at once and binds the rest, which a chain of startswith checks gets wrong at the edges.",
+  "origin": "authored",
+  "source": null
+}

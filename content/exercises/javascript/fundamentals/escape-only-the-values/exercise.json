@@ -1,0 +1,10 @@
+{
+  "title": "Escape only the values",
+  "language": "javascript",
+  "collection": "Syntax",
+  "order": 30,
+  "minutes": 4,
+  "idea": "A tag function receives a template's literal parts and its values separately, so it can escape only what came from outside.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,35 @@
+{
+  "title": "First unique character",
+  "collection": "Arrays and hashing",
+  "order": 60,
+  "minutes": 8,
+  "idea": "Counting every character first lets a second pass over the string return the earliest index whose count is exactly 1.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/first-unique-char",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/first-unique-char",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/dsa/first-unique-char",
+      "language": "javascript"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Backpressure",
+  "language": "python",
+  "collection": "Queues",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A queue with a maxsize makes put() wait while it is full, so a fast producer can never get more than that far ahead of a slow consumer.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Paid orders, zero included",
+  "language": "sql",
+  "collection": "Joins",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A condition on the right table in WHERE throws away the unmatched rows a LEFT JOIN kept, while the same condition in ON only decides what matches.",
+  "origin": "authored",
+  "source": null
+}

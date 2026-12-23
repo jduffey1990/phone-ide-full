@@ -1,0 +1,10 @@
+{
+  "title": "Has every scope",
+  "language": "python",
+  "collection": "Sets",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Splitting a string into a set turns membership into an exact token match, where membership in the string itself matches any substring.",
+  "origin": "authored",
+  "source": null
+}

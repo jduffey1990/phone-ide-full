@@ -1,0 +1,10 @@
+{
+  "title": "Time out and abort",
+  "language": "typescript",
+  "collection": "Cancellation",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A race only decides who wins; the losing work keeps running unless you abort it, and the timer keeps waiting unless you clear it.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Split in one pass",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 40,
+  "minutes": 2,
+  "idea": "A single reduce can sort items into two lists, asking the test once per item.",
+  "origin": "authored",
+  "source": null
+}

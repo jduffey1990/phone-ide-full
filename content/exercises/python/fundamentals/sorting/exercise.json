@@ -1,0 +1,10 @@
+{
+  "title": "Sorted() with the multi-key / mixed-direction gotcha",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 40,
+  "minutes": 5,
+  "idea": "Negating the number in a tuple key sorts bookings descending and names ascending, which a single reverse=True cannot do.",
+  "origin": "jordan",
+  "source": "imported"
+}

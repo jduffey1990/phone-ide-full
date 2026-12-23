@@ -1,0 +1,10 @@
+{
+  "title": "Forward with defaults",
+  "language": "python",
+  "collection": "Functions",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Unpacking two mappings into the same call raises on a repeated keyword, so defaults and overrides have to be merged into one dict first.",
+  "origin": "authored",
+  "source": null
+}

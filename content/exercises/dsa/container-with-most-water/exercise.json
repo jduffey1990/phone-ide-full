@@ -1,0 +1,27 @@
+{
+  "title": "Container with most water",
+  "collection": "Two pointers",
+  "order": 40,
+  "minutes": 10,
+  "idea": "The shorter wall caps the area, so moving its pointer inward is the only move that could find a larger container.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "javascript/dsa/container-with-most-water",
+      "language": "javascript"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+`allDigits`: /^\d+$/.test(text)

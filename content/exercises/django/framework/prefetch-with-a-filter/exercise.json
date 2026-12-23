@@ -1,0 +1,10 @@
+{
+  "title": "Prefetch with a filter",
+  "language": "python",
+  "collection": "Models and querysets (self-check)",
+  "order": 50,
+  "minutes": 4,
+  "idea": "Filtering a prefetched relation starts a new query per row, so the filter belongs inside the prefetch itself.",
+  "origin": "authored",
+  "source": null
+}

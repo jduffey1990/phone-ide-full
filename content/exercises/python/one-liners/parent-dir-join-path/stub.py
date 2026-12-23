@@ -1,0 +1,6 @@
+def parent_dir(path):
+    ...
+
+
+def join_path(a, b):
+    ...

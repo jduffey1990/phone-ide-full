@@ -1,0 +1,23 @@
+{
+  "title": "Is it a binary tree",
+  "collection": "Trees",
+  "order": 70,
+  "minutes": 10,
+  "idea": "A list of child-parent edges is one binary tree exactly when three counts hold: one parent per child, at most two children per parent, a single root.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/tree-constructor",
+      "language": "python"
+    }
+  ]
+}

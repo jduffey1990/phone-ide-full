@@ -1,0 +1,10 @@
+{
+  "title": "Worker pool",
+  "language": "python",
+  "collection": "Queues",
+  "order": 10,
+  "minutes": 8,
+  "idea": "A fixed set of worker tasks pulling from one shared queue bounds concurrency by the number of workers, not by the number of jobs.",
+  "origin": "authored",
+  "source": null
+}

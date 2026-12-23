@@ -1,0 +1,1 @@
+`valuesOf`: [...map.values()]

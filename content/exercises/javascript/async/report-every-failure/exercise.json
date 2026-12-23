@@ -1,0 +1,10 @@
+{
+  "title": "Report every failure",
+  "language": "javascript",
+  "collection": "Promises",
+  "order": 40,
+  "minutes": 4,
+  "idea": "`Promise.all` rejects at the first failure and drops every other result, while `Promise.allSettled` waits for all of them and reports each one.",
+  "origin": "authored",
+  "source": null
+}

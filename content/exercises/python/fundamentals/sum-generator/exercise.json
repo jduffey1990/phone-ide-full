@@ -1,0 +1,10 @@
+{
+  "title": "Sum() over a generator expression",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 220,
+  "minutes": 5,
+  "idea": "Passing sum a generator expression adds each product as it is made, with no intermediate list, and an empty input sums to 0.",
+  "origin": "jordan",
+  "source": "imported"
+}

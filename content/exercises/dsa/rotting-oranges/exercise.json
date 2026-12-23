@@ -1,0 +1,23 @@
+{
+  "title": "Rotting oranges",
+  "collection": "Grids and graphs",
+  "order": 40,
+  "minutes": 15,
+  "idea": "Starting the queue with every rotten orange at once makes each round of the search one minute of rot spreading from all of them together.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/rotting-oranges",
+      "language": "python"
+    }
+  ]
+}

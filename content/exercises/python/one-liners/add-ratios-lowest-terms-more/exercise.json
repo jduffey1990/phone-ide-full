@@ -1,0 +1,10 @@
+{
+  "title": "Add ratios, lowest terms, parse ratio",
+  "language": "python",
+  "collection": "Python Standard Library: Decimal and Fractions",
+  "order": 50,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

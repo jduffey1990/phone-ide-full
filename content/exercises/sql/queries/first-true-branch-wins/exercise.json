@@ -1,0 +1,10 @@
+{
+  "title": "Price bands",
+  "language": "sql",
+  "collection": "Filtering and NULLs",
+  "order": 50,
+  "minutes": 3,
+  "idea": "A CASE expression returns the first branch whose condition is true, so overlapping conditions must run from narrowest to widest.",
+  "origin": "authored",
+  "source": null
+}

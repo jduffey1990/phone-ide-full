@@ -1,0 +1,10 @@
+{
+  "title": "Zip two lists",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 60,
+  "minutes": 2,
+  "idea": "Zipping walks both lists by index, so the result is as long as the shorter list.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,6 @@
+def to_tuple(arr):
+    ...
+
+
+def single_item_tuple(x):
+    ...

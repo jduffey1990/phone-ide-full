@@ -1,0 +1,14 @@
+{
+  "title": "Cache for a while",
+  "collection": "Caching",
+  "order": 10,
+  "minutes": 6,
+  "idea": "A cached entry stores the time it was fetched, and it is fresh only while the clock says it is younger than its lifetime.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/cache-for-a-while", "language": "python" }
+  ]
+}

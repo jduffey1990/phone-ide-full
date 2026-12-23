@@ -1,0 +1,10 @@
+{
+  "title": "Order by priority",
+  "language": "python",
+  "collection": "Dataclasses",
+  "order": 30,
+  "minutes": 4,
+  "idea": "An ordered dataclass compares its fields as a tuple in declaration order, and a field marked out of comparison is left out of both ordering and equality.",
+  "origin": "authored",
+  "source": null
+}

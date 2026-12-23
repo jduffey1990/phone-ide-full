@@ -1,0 +1,10 @@
+{
+  "title": "Keep store values live",
+  "language": "vue",
+  "collection": "Composition (self-check)",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Destructuring a reactive object copies its current values out of the proxy, so the copies never update.",
+  "origin": "authored",
+  "source": null
+}

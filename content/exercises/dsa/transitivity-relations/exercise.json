@@ -1,0 +1,23 @@
+{
+  "title": "Transitivity relations",
+  "collection": "Grids and graphs",
+  "order": 90,
+  "minutes": 20,
+  "idea": "Reachability over any number of hops is built by allowing one more middle node per pass, which only works when the middle node is the outermost loop.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "typescript/dsa/transitivity-relations",
+      "language": "typescript"
+    }
+  ]
+}

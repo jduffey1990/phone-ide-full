@@ -1,0 +1,14 @@
+{
+  "title": "Two requests at once",
+  "collection": "Concurrency",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Requests that do not need each other's answers should be in flight together, so the total wait is the slower one instead of the sum.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "javascript/apis/two-requests-at-once", "language": "javascript" }
+  ]
+}

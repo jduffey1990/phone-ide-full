@@ -1,0 +1,10 @@
+{
+  "title": "Find NaN in a list",
+  "language": "javascript",
+  "collection": "Values",
+  "order": 30,
+  "minutes": 2,
+  "idea": "Membership tests that use `===` can never find NaN, while SameValueZero, the comparison `includes`, Map, and Set use, finds it and still treats 0 and -0 as equal.",
+  "origin": "authored",
+  "source": null
+}

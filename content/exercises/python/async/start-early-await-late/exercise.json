@@ -1,0 +1,10 @@
+{
+  "title": "Start early, await late",
+  "language": "python",
+  "collection": "Concurrency",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Wrapping independent work in a task starts it right away, so it runs while you await a dependent chain and you collect it at the end.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,6 @@
+class NotFoundError(Exception):
+    ...
+
+
+def find_or_raise(d, key):
+    ...

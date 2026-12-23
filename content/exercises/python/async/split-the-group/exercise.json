@@ -1,0 +1,10 @@
+{
+  "title": "Split the group",
+  "language": "python",
+  "collection": "Errors",
+  "order": 30,
+  "minutes": 5,
+  "idea": "except* matches by type inside an ExceptionGroup, nested groups included, and re-raises whatever it did not handle.",
+  "origin": "authored",
+  "source": null
+}

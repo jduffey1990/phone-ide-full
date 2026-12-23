@@ -1,0 +1,10 @@
+{
+  "title": "Share of revenue",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 80,
+  "minutes": 5,
+  "idea": "A window over a grouped query runs after GROUP BY, so SUM(SUM(x)) OVER () puts the grand total on every group's row.",
+  "origin": "authored",
+  "source": null
+}

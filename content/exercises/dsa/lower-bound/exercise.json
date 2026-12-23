@@ -1,0 +1,12 @@
+{
+  "title": "Lower bound",
+  "collection": "Binary search",
+  "order": 30,
+  "minutes": 8,
+  "idea": "A binary search with no early return on a match keeps narrowing until it stands on the first of several equal items.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [{ "id": "typescript/dsa/lower-bound", "language": "typescript" }]
+}

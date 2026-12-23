@@ -1,0 +1,10 @@
+{
+  "title": "The last seven days",
+  "language": "sql",
+  "collection": "Dates and strings",
+  "order": 40,
+  "minutes": 3,
+  "idea": "Seven days counting today starts six days back, so a date window boundary is an off-by-one waiting to happen.",
+  "origin": "authored",
+  "source": null
+}

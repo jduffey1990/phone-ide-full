@@ -1,0 +1,10 @@
+{
+  "title": "Strip secrets everywhere",
+  "language": "javascript",
+  "collection": "JSON and dates",
+  "order": 10,
+  "minutes": 3,
+  "idea": "`JSON.stringify` calls a replacer for every key at every depth, and returning `undefined` leaves that key out.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Build the query string",
+  "collection": "Requests",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A query string builder percent-encodes every key and value, so an ampersand, an equals sign or a space in user input cannot change what the server reads.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/http-build-url",
+      "language": "python"
+    },
+    {
+      "id": "javascript/apis/build-the-query-string",
+      "language": "javascript"
+    }
+  ]
+}

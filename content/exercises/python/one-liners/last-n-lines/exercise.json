@@ -1,0 +1,10 @@
+{
+  "title": "Last n lines",
+  "language": "python",
+  "collection": "Lists",
+  "order": 40,
+  "minutes": 2,
+  "idea": "Minus zero is zero, so a negative slice start of -n returns the whole list when n is 0.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Truly private balance",
+  "language": "typescript",
+  "collection": "Classes",
+  "order": 20,
+  "minutes": 2,
+  "idea": "TypeScript's private keyword vanishes when types are stripped, while a # field is enforced by the engine and invisible to keys, JSON and outside code.",
+  "origin": "authored",
+  "source": null
+}

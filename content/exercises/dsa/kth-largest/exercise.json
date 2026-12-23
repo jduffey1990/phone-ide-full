@@ -1,0 +1,23 @@
+{
+  "title": "Kth largest element",
+  "collection": "Heaps",
+  "order": 10,
+  "minutes": 8,
+  "idea": "A min-heap capped at k evicts its smallest each time it overflows, so the k largest survive with the kth largest on top.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/kth-largest",
+      "language": "python"
+    }
+  ]
+}

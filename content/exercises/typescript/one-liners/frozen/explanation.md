@@ -1,0 +1,1 @@
+`frozen`: Object.freeze(config)

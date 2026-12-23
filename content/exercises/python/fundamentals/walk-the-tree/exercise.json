@@ -1,0 +1,10 @@
+{
+  "title": "Walk the tree",
+  "language": "python",
+  "collection": "Iteration",
+  "order": 40,
+  "minutes": 4,
+  "idea": "Calling a generator function only creates a generator, so a recursive generator must delegate to the child with `yield from` or the child's items are silently lost.",
+  "origin": "authored",
+  "source": null
+}

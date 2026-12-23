@@ -1,0 +1,10 @@
+{
+  "title": "Count undirected links",
+  "language": "python",
+  "collection": "Sets",
+  "order": 20,
+  "minutes": 2,
+  "idea": "A frozenset is hashable and ignores order, so it works as a key for pairs where (a, b) and (b, a) are the same thing.",
+  "origin": "authored",
+  "source": null
+}

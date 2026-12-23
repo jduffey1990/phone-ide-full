@@ -1,0 +1,10 @@
+{
+  "title": "Truthiness + the `or` default idiom",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 260,
+  "minutes": 5,
+  "idea": "An or expression returns the fallback for every falsy value, so 0 and the empty string get replaced along with None.",
+  "origin": "jordan",
+  "source": "imported"
+}

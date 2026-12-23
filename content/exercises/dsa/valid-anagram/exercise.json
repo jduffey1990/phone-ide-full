@@ -1,0 +1,23 @@
+{
+  "title": "Valid anagram",
+  "collection": "Arrays and hashing",
+  "order": 30,
+  "minutes": 6,
+  "idea": "Two strings are anagrams exactly when their per-character counts are equal, which a count map checks without sorting.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/valid-anagram",
+      "language": "python"
+    }
+  ]
+}

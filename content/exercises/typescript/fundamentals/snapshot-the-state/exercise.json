@@ -1,0 +1,10 @@
+{
+  "title": "Snapshot the state",
+  "language": "typescript",
+  "collection": "Copying and equality",
+  "order": 10,
+  "minutes": 2,
+  "idea": "structuredClone copies the whole object graph and keeps Dates, Maps and Sets, where spread shares nested objects and a JSON round trip flattens them.",
+  "origin": "authored",
+  "source": null
+}

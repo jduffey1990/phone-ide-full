@@ -1,0 +1,10 @@
+{
+  "title": "Tally in first-vote order",
+  "language": "javascript",
+  "collection": "Maps and Sets",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Object keys that look like array indexes are listed in numeric order before all others, so a Map is the way to keep insertion order for arbitrary keys.",
+  "origin": "authored",
+  "source": null
+}

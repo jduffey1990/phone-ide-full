@@ -1,0 +1,3 @@
+What you get after awaiting fetchUser(), derived from the function.
+
+Each drill is a type alias: replace TODO with one line built around a single built-in utility type.

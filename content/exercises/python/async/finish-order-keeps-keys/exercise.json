@@ -1,0 +1,10 @@
+{
+  "title": "Finish order, with keys",
+  "language": "python",
+  "collection": "Concurrency",
+  "order": 30,
+  "minutes": 5,
+  "idea": "as_completed hands back results in the order they finish but forgets which input each came from, so the key has to travel inside the result.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Parse iso",
+  "language": "typescript",
+  "collection": "TS Standard Library: Dates",
+  "order": 10,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Preview an album",
+  "collection": "JSONPlaceholder client",
+  "order": 50,
+  "minutes": 5,
+  "idea": "Taking the first five of a list is safe when the list is shorter, so a preview needs no length check.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/first-five-photo-titles",
+      "language": "python"
+    }
+  ]
+}

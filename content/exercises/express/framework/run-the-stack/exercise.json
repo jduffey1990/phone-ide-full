@@ -1,0 +1,10 @@
+{
+  "title": "Run the stack",
+  "language": "javascript",
+  "collection": "How Express dispatches",
+  "order": 10,
+  "minutes": 6,
+  "idea": "Express runs the stack through one `next` function that advances an index, so a layer that never calls it ends the chain and running off the end is a 404.",
+  "origin": "authored",
+  "source": null
+}

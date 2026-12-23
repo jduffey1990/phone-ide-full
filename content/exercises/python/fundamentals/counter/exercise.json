@@ -1,0 +1,10 @@
+{
+  "title": "Collections.Counter + the most_common tie gotcha",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 70,
+  "minutes": 5,
+  "idea": "Counter tallies in one pass, but sorting its items by negated count and then name is what makes ties come out alphabetically.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "A funnel, in order",
+  "language": "sql",
+  "collection": "Reporting",
+  "order": 40,
+  "minutes": 7,
+  "idea": "Putting each user's first time at every step on one row lets a funnel check that the steps happened in order.",
+  "origin": "authored",
+  "source": null
+}

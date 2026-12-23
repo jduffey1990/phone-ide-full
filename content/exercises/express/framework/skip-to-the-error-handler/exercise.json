@@ -1,0 +1,10 @@
+{
+  "title": "Skip to the error handler",
+  "language": "javascript",
+  "collection": "How Express dispatches",
+  "order": 20,
+  "minutes": 6,
+  "idea": "Express tells error handlers apart by their declared parameter count, so `next(err)` skips every layer with fewer than four parameters.",
+  "origin": "authored",
+  "source": null
+}

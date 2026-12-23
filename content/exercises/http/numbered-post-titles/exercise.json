@@ -1,0 +1,23 @@
+{
+  "title": "Number a user's post titles",
+  "collection": "JSONPlaceholder client",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Filtering belongs in the query string, so the server sends only that user's posts.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/numbered-post-titles",
+      "language": "python"
+    }
+  ]
+}

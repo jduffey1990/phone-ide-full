@@ -1,0 +1,10 @@
+{
+  "title": "Defaultdict as an accumulator   (WORKED EXAMPLE)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A defaultdict(float) creates 0.0 for a missing key on first touch, so += can sum totals with no existence check.",
+  "origin": "jordan",
+  "source": "imported"
+}

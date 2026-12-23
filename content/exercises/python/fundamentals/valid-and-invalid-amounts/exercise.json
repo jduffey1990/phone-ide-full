@@ -1,0 +1,10 @@
+{
+  "title": "Valid and invalid amounts",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 120,
+  "minutes": 5,
+  "idea": "The float conversion is the validation, so a row that raises lands in the invalid ids and every other row keeps a float amount.",
+  "origin": "jordan",
+  "source": "imported"
+}

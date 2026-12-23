@@ -1,0 +1,10 @@
+{
+  "title": "Loop it twice",
+  "language": "python",
+  "collection": "Iteration",
+  "order": 30,
+  "minutes": 4,
+  "idea": "An iterable hands out a new iterator on every `__iter__` call, while an object that is its own iterator can only be looped once.",
+  "origin": "authored",
+  "source": null
+}

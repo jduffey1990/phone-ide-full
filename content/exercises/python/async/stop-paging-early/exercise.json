@@ -1,0 +1,10 @@
+{
+  "title": "Stop paging early",
+  "language": "python",
+  "collection": "Async for and async with",
+  "order": 10,
+  "minutes": 4,
+  "idea": "An async generator pauses at each yield, so the next page is fetched only when the caller asks for more.",
+  "origin": "authored",
+  "source": null
+}

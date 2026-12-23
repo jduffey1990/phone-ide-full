@@ -1,0 +1,10 @@
+{
+  "title": "EAFP: try/except instead of look-before-you-leap",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 270,
+  "minutes": 5,
+  "idea": "Trying the whole nested lookup and catching KeyError or TypeError replaces a membership check at every level.",
+  "origin": "jordan",
+  "source": "imported"
+}

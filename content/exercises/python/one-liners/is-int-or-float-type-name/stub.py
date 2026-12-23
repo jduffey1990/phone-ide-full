@@ -1,0 +1,6 @@
+def is_int_or_float(x):
+    ...
+
+
+def type_name(x):
+    ...

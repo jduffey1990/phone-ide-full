@@ -1,0 +1,1 @@
+`resolved`: Promise.resolve(value)

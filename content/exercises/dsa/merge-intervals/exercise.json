@@ -1,0 +1,31 @@
+{
+  "title": "Merge intervals",
+  "collection": "Intervals",
+  "order": 10,
+  "minutes": 10,
+  "idea": "Sorting by start means each interval can only overlap the last merged one, so one sweep either extends it to the larger end or starts a new one.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/merge-intervals-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/merge-intervals",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/merge-intervals",
+      "language": "typescript"
+    }
+  ]
+}

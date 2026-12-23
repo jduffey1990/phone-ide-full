@@ -1,0 +1,10 @@
+{
+  "title": "A list in words",
+  "language": "typescript",
+  "collection": "Intl",
+  "order": 40,
+  "minutes": 2,
+  "idea": "ListFormat knows the locale's rules for joining items, including that two items take no comma.",
+  "origin": "authored",
+  "source": null
+}

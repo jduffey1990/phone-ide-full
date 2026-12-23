@@ -1,0 +1,10 @@
+{
+  "title": "Window averages",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 150,
+  "minutes": 4,
+  "idea": "A list of n items has n - k + 1 windows of size k, and a slice at each start gives one window.",
+  "origin": "jordan",
+  "source": "imported"
+}

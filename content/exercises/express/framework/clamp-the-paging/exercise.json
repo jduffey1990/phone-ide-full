@@ -1,0 +1,10 @@
+{
+  "title": "Clamp the paging",
+  "language": "javascript",
+  "collection": "Validation",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Query values arrive as untrusted strings, or arrays when a key repeats, so paging parameters are parsed strictly and clamped into a safe range.",
+  "origin": "authored",
+  "source": null
+}

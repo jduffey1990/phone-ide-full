@@ -1,0 +1,10 @@
+{
+  "title": "Iso string, day only",
+  "language": "typescript",
+  "collection": "TS Standard Library: Dates",
+  "order": 40,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

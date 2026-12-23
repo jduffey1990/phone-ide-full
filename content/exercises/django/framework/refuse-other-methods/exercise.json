@@ -1,0 +1,10 @@
+{
+  "title": "Refuse other methods",
+  "language": "python",
+  "collection": "Requests and views",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A request whose method the URL does not support gets 405 with an Allow header, because the method is wrong, not the resource.",
+  "origin": "authored",
+  "source": null
+}

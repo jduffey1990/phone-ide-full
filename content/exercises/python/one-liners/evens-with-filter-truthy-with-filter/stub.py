@@ -1,0 +1,6 @@
+def evens_with_filter(arr):
+    ...
+
+
+def truthy_with_filter(arr):
+    ...

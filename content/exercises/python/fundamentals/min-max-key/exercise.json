@@ -1,0 +1,10 @@
+{
+  "title": "Min() / max() with key= and default=",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 210,
+  "minutes": 5,
+  "idea": "Calling min with key returns the whole cheapest item, and default=None handles empty input without a try or a length check.",
+  "origin": "jordan",
+  "source": "imported"
+}

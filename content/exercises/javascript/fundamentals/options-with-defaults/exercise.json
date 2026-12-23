@@ -1,0 +1,10 @@
+{
+  "title": "Options with defaults",
+  "language": "javascript",
+  "collection": "Syntax",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Destructuring defaults fill in missing properties, but the options object itself needs its own default or a call with no argument throws.",
+  "origin": "authored",
+  "source": null
+}

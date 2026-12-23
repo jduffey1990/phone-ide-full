@@ -1,0 +1,10 @@
+{
+  "title": "First, or first n",
+  "language": "typescript",
+  "collection": "Narrowing",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Overload signatures disappear at runtime, so the one implementation must branch on whether the argument was passed, not on whether it is truthy.",
+  "origin": "authored",
+  "source": null
+}

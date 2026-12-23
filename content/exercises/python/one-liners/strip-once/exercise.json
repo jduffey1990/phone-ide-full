@@ -1,0 +1,10 @@
+{
+  "title": "Strip once",
+  "language": "python",
+  "collection": "Comprehensions",
+  "order": 50,
+  "minutes": 3,
+  "idea": "An assignment expression in a comprehension's filter binds a name the item expression can reuse, so the work is done once per item.",
+  "origin": "authored",
+  "source": null
+}

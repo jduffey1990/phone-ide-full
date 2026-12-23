@@ -1,0 +1,10 @@
+{
+  "title": "Drop the prefix",
+  "language": "python",
+  "collection": "Strings",
+  "order": 60,
+  "minutes": 2,
+  "idea": "Stripping from the left removes any run of the given characters, while removing a prefix cuts one exact string once.",
+  "origin": "authored",
+  "source": null
+}

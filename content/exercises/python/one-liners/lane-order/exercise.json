@@ -1,0 +1,10 @@
+{
+  "title": "Lane order",
+  "language": "python",
+  "collection": "Sorting and keys",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Sorting the positions instead of the values, keyed by the value at each position, gives the order the items would finish in.",
+  "origin": "authored",
+  "source": null
+}

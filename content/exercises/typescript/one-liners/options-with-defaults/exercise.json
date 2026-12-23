@@ -1,0 +1,10 @@
+{
+  "title": "Options with defaults",
+  "language": "typescript",
+  "collection": "Destructuring",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Destructuring defaults apply only when a value is undefined, so 0 survives and a missing options object needs its own default.",
+  "origin": "authored",
+  "source": null
+}

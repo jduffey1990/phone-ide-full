@@ -1,0 +1,10 @@
+{
+  "title": "Who referred whom",
+  "language": "sql",
+  "collection": "Joins",
+  "order": 40,
+  "minutes": 3,
+  "idea": "Joining a table to itself under two aliases lets a row look up another row of the same table.",
+  "origin": "authored",
+  "source": null
+}

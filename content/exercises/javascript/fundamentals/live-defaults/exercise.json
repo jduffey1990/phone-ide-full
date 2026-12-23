@@ -1,0 +1,10 @@
+{
+  "title": "Live defaults",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Reading a property walks up the prototype chain, but writing one always lands on the object itself.",
+  "origin": "authored",
+  "source": null
+}

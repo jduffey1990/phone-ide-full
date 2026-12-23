@@ -1,0 +1,23 @@
+{
+  "title": "Inject the HTTP function",
+  "collection": "Requests",
+  "order": 100,
+  "minutes": 5,
+  "idea": "Passing the function that makes the request in as a parameter lets a test hand in a fake, so network code is checked offline with no real request.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/http-get-json",
+      "language": "python"
+    }
+  ]
+}

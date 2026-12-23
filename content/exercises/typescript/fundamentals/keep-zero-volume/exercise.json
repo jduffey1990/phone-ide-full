@@ -1,0 +1,10 @@
+{
+  "title": "Keep a zero volume",
+  "language": "typescript",
+  "collection": "Defaults",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A fallback should replace only a missing value, not every falsy one, because 0 and empty string are real answers.",
+  "origin": "authored",
+  "source": null
+}

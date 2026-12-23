@@ -1,0 +1,10 @@
+{
+  "title": "Monthly transaction report",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 160,
+  "minutes": 15,
+  "idea": "In a single pass, a try/except around the amount sends a bad row to invalid_ids and skips it before any total is touched.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,1 @@
+`Settings`: typeof defaults

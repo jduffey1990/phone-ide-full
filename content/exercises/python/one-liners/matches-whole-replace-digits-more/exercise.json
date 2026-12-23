@@ -1,0 +1,10 @@
+{
+  "title": "Matches whole, replace digits, split on non alnum",
+  "language": "python",
+  "collection": "Python Vocabulary: Regex",
+  "order": 20,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

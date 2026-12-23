@@ -1,0 +1,27 @@
+{
+  "title": "Maximum subarray sum",
+  "collection": "Dynamic programming",
+  "order": 50,
+  "minutes": 6,
+  "idea": "The best run ending at each position either extends the best run ending just before it or starts fresh at this number.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/max-subarray-sum-stdin",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/max-subarray-sum-stdin",
+      "language": "typescript"
+    }
+  ]
+}

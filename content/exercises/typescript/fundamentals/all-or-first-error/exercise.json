@@ -1,0 +1,10 @@
+{
+  "title": "All or first error",
+  "language": "typescript",
+  "collection": "Unions",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Checking the ok tag narrows each Result, and returning the first failure as is lets a list of Results short-circuit like a single one.",
+  "origin": "authored",
+  "source": null
+}

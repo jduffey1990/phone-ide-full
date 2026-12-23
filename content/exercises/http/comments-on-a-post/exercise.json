@@ -1,0 +1,23 @@
+{
+  "title": "Count and name a post's comments",
+  "collection": "JSONPlaceholder client",
+  "order": 40,
+  "minutes": 5,
+  "idea": "One response can answer two questions, so the count and the names both come from a single request.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/comments-on-a-post",
+      "language": "python"
+    }
+  ]
+}

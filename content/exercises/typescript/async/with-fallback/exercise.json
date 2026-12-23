@@ -1,0 +1,10 @@
+{
+  "title": "With fallback",
+  "language": "typescript",
+  "collection": "TS Standard Library: Promises and Timers",
+  "order": 90,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

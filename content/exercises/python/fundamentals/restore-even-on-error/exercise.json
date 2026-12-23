@@ -1,0 +1,10 @@
+{
+  "title": "Restore even on error",
+  "language": "python",
+  "collection": "Errors and cleanup",
+  "order": 40,
+  "minutes": 3,
+  "idea": "In a generator-based context manager the exception is raised at the yield, so cleanup after the yield only runs on error if it sits in a finally block.",
+  "origin": "authored",
+  "source": null
+}

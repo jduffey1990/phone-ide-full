@@ -1,0 +1,10 @@
+{
+  "title": "Validate and lowercase an email",
+  "language": "python",
+  "collection": "Cleaning Messy Data",
+  "order": 40,
+  "minutes": 4,
+  "idea": "Stripping and lowercasing before the regex match means the pattern only has to describe one clean form, which is also what gets returned.",
+  "origin": "jordan",
+  "source": "imported"
+}

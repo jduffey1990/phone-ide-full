@@ -1,0 +1,10 @@
+{
+  "title": "Branded user id",
+  "language": "typescript",
+  "collection": "Parsing",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A brand exists only in the type checker, so the validating constructor is the one place at runtime where the guarantee is earned.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Average order value",
+  "language": "sql",
+  "collection": "Aggregation",
+  "order": 50,
+  "minutes": 4,
+  "idea": "An average of group averages weighs every group equally, so it matches the overall average only when the groups are the same size.",
+  "origin": "authored",
+  "source": null
+}

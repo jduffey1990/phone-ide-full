@@ -1,0 +1,10 @@
+{
+  "title": "Severity order",
+  "language": "python",
+  "collection": "Sorting and keys",
+  "order": 40,
+  "minutes": 2,
+  "idea": "When the order is a fixed list of labels rather than alphabetical, the key is each label's position in that list.",
+  "origin": "authored",
+  "source": null
+}

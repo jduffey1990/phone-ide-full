@@ -1,0 +1,10 @@
+{
+  "title": "Zip that checks length",
+  "language": "python",
+  "collection": "Unpacking",
+  "order": 20,
+  "minutes": 2,
+  "idea": "Plain zip stops silently at the shortest input, and the strict flag turns a length mismatch into an error instead of lost data.",
+  "origin": "authored",
+  "source": null
+}

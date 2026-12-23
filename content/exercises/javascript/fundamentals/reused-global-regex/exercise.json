@@ -1,0 +1,10 @@
+{
+  "title": "A regex that remembers",
+  "language": "javascript",
+  "collection": "Regex",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A regex with the `g` flag keeps where its last match ended in `lastIndex`, so reusing it with `test` gives alternating answers.",
+  "origin": "authored",
+  "source": null
+}

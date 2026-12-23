@@ -1,0 +1,1 @@
+`smallest`: Math.min(...nums)

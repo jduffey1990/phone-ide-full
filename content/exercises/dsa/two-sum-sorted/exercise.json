@@ -1,0 +1,23 @@
+{
+  "title": "Two sum on sorted input",
+  "collection": "Two pointers",
+  "order": 20,
+  "minutes": 8,
+  "idea": "On sorted input the sum of the two ends says which end to move, because stepping the left raises the sum while stepping the right lowers it.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/two-sum-sorted",
+      "language": "python"
+    }
+  ]
+}

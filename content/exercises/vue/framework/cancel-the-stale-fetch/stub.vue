@@ -1,0 +1,33 @@
+<script setup>
+import { ref, watch } from "vue"
+
+const props = defineProps({ userId: { type: Number, required: true } })
+
+const user = ref(null)
+const loading = ref(false)
+const error = ref(null)
+
+watch(
+  () => props.userId,
+  async (id) => {
+    loading.value = true
+    error.value = null
+    try {
+      const res = await fetch(`https://jsonplaceholder.typicode.com/users/${id}`)
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      user.value = await res.json()
+    } catch (e) {
+      error.value = e
+    } finally {
+      loading.value = false
+    }
+  },
+  { immediate: true },
+)
+</script>
+
+<template>
+  <p v-if="loading">Loading...</p>
+  <p v-else-if="error">Could not load: {{ error.message }}</p>
+  <p v-else-if="user">{{ user.name }}, {{ user.email }}</p>
+</template>

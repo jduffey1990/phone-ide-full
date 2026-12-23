@@ -1,0 +1,1 @@
+`isList`: Array.isArray(value)

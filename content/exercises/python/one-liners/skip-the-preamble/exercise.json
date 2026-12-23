@@ -1,0 +1,10 @@
+{
+  "title": "Skip the preamble",
+  "language": "python",
+  "collection": "itertools and collections",
+  "order": 20,
+  "minutes": 2,
+  "idea": "Dropping while a condition holds stops testing at the first item that fails, so matching items later in the input are kept.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "A balance nobody else can touch",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A `#` field is stored where only code inside the class body can reach it, so it never shows up in keys, JSON, or from outside.",
+  "origin": "authored",
+  "source": null
+}

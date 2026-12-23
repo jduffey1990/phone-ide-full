@@ -1,0 +1,10 @@
+{
+  "title": "Reformat every date",
+  "language": "typescript",
+  "collection": "Regex",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A replacement string can refer to named groups with $<name>, so a rewrite reads like the format it produces.",
+  "origin": "authored",
+  "source": null
+}

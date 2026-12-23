@@ -1,0 +1,23 @@
+{
+  "title": "Path sum",
+  "collection": "Trees",
+  "order": 60,
+  "minutes": 8,
+  "idea": "The remaining target shrinks by each node's value on the way down, and only a leaf that brings it to exactly 0 counts as a match.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/path-sum",
+      "language": "python"
+    }
+  ]
+}

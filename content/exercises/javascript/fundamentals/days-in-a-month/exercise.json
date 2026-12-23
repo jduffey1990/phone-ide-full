@@ -1,0 +1,10 @@
+{
+  "title": "Days in a month",
+  "language": "javascript",
+  "collection": "JSON and dates",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Date months count from 0 and out-of-range days roll over, so day 0 of the next month is the last day of this one.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Without vowels, camel to snake, letters and digits",
+  "language": "typescript",
+  "collection": "TS Standard Library: Regex",
+  "order": 80,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

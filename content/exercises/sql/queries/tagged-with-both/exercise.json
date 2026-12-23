@@ -1,0 +1,10 @@
+{
+  "title": "Tagged with both",
+  "language": "sql",
+  "collection": "Joins",
+  "order": 50,
+  "minutes": 5,
+  "idea": "Each row of a many-to-many join carries one tag, so \"has both tags\" is a question about a tour's group of rows, not any single row.",
+  "origin": "authored",
+  "source": null
+}

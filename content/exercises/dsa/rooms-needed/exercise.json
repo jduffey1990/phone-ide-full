@@ -1,0 +1,23 @@
+{
+  "title": "Rooms needed",
+  "collection": "Intervals",
+  "order": 30,
+  "minutes": 8,
+  "idea": "The rooms needed equal the most meetings running at once, which shows up when meetings are taken in start order and each one first asks whether the earliest-ending room is free.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/rooms-needed",
+      "language": "python"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Never paid",
+  "language": "sql",
+  "collection": "Joins",
+  "order": 30,
+  "minutes": 4,
+  "idea": "Rows a LEFT JOIN could not match carry NULL on the right side, so keeping only that NULL keeps exactly the unmatched rows.",
+  "origin": "authored",
+  "source": null
+}

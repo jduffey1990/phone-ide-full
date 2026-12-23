@@ -1,0 +1,10 @@
+{
+  "title": "Change the caller's list",
+  "language": "python",
+  "collection": "Values and identity",
+  "order": 40,
+  "minutes": 3,
+  "idea": "Assigning to a parameter name only rebinds the local name, while assigning to the full slice replaces the contents of the list the caller holds.",
+  "origin": "authored",
+  "source": null
+}

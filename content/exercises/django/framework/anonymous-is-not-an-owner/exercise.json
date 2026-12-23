@@ -1,0 +1,10 @@
+{
+  "title": "Anonymous is not an owner",
+  "language": "python",
+  "collection": "Middleware and permissions",
+  "order": 30,
+  "minutes": 3,
+  "idea": "An ownership check has to refuse the anonymous user first, because a missing user compares equal to a missing owner.",
+  "origin": "authored",
+  "source": null
+}

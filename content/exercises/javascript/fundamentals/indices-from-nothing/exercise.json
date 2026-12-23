@@ -1,0 +1,10 @@
+{
+  "title": "Indices from nothing",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 20,
+  "minutes": 2,
+  "idea": "`new Array(n)` makes n empty slots rather than n undefineds, and `map` skips empty slots.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Load both at once",
+  "language": "typescript",
+  "collection": "Promises",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A promise starts its work when it is created, not when it is awaited, so starting both requests before awaiting either lets them overlap.",
+  "origin": "authored",
+  "source": null
+}

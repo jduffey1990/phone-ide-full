@@ -1,0 +1,10 @@
+{
+  "title": "Unchanged settings",
+  "language": "python",
+  "collection": "Dicts",
+  "order": 30,
+  "minutes": 2,
+  "idea": "A dict's items view behaves like a set of (key, value) pairs, so intersecting two of them finds keys that agree on their value.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Sum all, kwargs as dict, call with list, call with dict",
+  "language": "python",
+  "collection": "Python Vocabulary: Functions & generators",
+  "order": 20,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

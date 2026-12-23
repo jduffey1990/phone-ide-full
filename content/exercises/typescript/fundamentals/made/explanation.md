@@ -1,0 +1,1 @@
+`Made`: ReturnType<typeof makeUser>

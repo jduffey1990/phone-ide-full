@@ -1,0 +1,10 @@
+{
+  "title": "Newest version first",
+  "language": "python",
+  "collection": "Sorting and keys",
+  "order": 30,
+  "minutes": 2,
+  "idea": "Version strings compare character by character, so they must be keyed as tuples of integers to order numerically.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Not found is an answer",
+  "collection": "Requests",
+  "order": 60,
+  "minutes": 4,
+  "idea": "A 404 for a lookup is a normal answer that maps to null, while every other error status is still a failure.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/not-found-is-none", "language": "python" },
+    { "id": "typescript/apis/missing-is-not-an-error", "language": "typescript" }
+  ]
+}

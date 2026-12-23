@@ -1,0 +1,10 @@
+{
+  "title": "Pick only what exists",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Building an object from a list of entries lets you decide exactly which keys exist, so a key the source lacks is never created.",
+  "origin": "authored",
+  "source": null
+}

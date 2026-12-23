@@ -1,0 +1,10 @@
+{
+  "title": "Customers per email domain",
+  "language": "sql",
+  "collection": "Dates and strings",
+  "order": 50,
+  "minutes": 4,
+  "idea": "Text compares character by character, so values must be normalized before they are grouped.",
+  "origin": "authored",
+  "source": null
+}

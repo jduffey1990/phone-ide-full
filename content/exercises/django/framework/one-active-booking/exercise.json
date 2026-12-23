@@ -1,0 +1,10 @@
+{
+  "title": "One active booking",
+  "language": "python",
+  "collection": "Models and querysets (self-check)",
+  "order": 10,
+  "minutes": 4,
+  "idea": "A unique constraint with a condition enforces a rule on only some of the rows, in the database where no race can slip past it.",
+  "origin": "authored",
+  "source": null
+}

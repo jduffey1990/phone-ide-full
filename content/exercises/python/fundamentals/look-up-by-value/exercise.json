@@ -1,0 +1,10 @@
+{
+  "title": "Look up by value",
+  "language": "python",
+  "collection": "Language features",
+  "order": 10,
+  "minutes": 3,
+  "idea": "Enum members are not equal to their raw values, so text has to be converted with a lookup by value, which also rejects unknown text with ValueError.",
+  "origin": "authored",
+  "source": null
+}

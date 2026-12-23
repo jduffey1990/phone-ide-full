@@ -1,0 +1,1 @@
+`backwards`: [...text].reverse().join('')

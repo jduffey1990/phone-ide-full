@@ -1,0 +1,23 @@
+{
+  "title": "Validate a binary search tree",
+  "collection": "Trees",
+  "order": 40,
+  "minutes": 10,
+  "idea": "Each node must sit inside a low and high bound inherited from all its ancestors, because checking only against its parent misses deeper violations.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/validate-bst",
+      "language": "python"
+    }
+  ]
+}

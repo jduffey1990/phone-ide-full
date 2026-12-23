@@ -1,0 +1,10 @@
+{
+  "title": "Two customers named Sam",
+  "language": "sql",
+  "collection": "Aggregation",
+  "order": 60,
+  "minutes": 3,
+  "idea": "Grouping by a name merges different people who share it, so group by the key and carry the name along.",
+  "origin": "authored",
+  "source": null
+}

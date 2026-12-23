@@ -1,0 +1,16 @@
+{
+  "title": "Validate at the boundary",
+  "collection": "Data shape",
+  "order": 10,
+  "minutes": 7,
+  "idea": "Turn the raw response into your own shape as it arrives, and fail there with the name of the bad field instead of a crash somewhere later.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/validate-at-the-boundary", "language": "python" },
+    { "id": "typescript/apis/map-the-todos", "language": "typescript" },
+    { "id": "javascript/apis/map-at-the-boundary", "language": "javascript" }
+  ]
+}

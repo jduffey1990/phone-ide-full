@@ -1,0 +1,23 @@
+{
+  "title": "Subarray sum equals k",
+  "collection": "Prefix sums",
+  "order": 20,
+  "minutes": 15,
+  "idea": "A subarray sums to k exactly when two running totals differ by k, so counting how often each earlier total has occurred counts the subarrays ending at each position.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/subarray-sum-k",
+      "language": "python"
+    }
+  ]
+}

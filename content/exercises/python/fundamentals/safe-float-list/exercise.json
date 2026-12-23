@@ -1,0 +1,10 @@
+{
+  "title": "Safe float conversion",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 100,
+  "minutes": 4,
+  "idea": "Calling float inside try and catching ValueError and TypeError handles every bad input without checking each value's type first.",
+  "origin": "jordan",
+  "source": "imported"
+}

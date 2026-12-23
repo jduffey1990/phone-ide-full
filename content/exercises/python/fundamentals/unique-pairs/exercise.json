@@ -1,0 +1,10 @@
+{
+  "title": "Unique pairs",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 140,
+  "minutes": 4,
+  "idea": "Starting the inner index at i + 1 yields each unordered pair once and never pairs an item with itself.",
+  "origin": "jordan",
+  "source": "imported"
+}

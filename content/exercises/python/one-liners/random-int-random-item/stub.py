@@ -1,0 +1,6 @@
+def random_int(lo, hi):
+    ...
+
+
+def random_item(arr):
+    ...

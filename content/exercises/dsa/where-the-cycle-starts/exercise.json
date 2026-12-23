@@ -1,0 +1,23 @@
+{
+  "title": "Where the cycle starts",
+  "collection": "Linked lists",
+  "order": 30,
+  "minutes": 10,
+  "idea": "After a slow and a fast pointer meet inside a cycle, a pointer from the head and one from the meeting point, moving one step each, meet at the cycle's first node.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/where-the-cycle-starts",
+      "language": "python"
+    }
+  ]
+}

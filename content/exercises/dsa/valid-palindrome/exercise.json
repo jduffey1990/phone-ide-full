@@ -1,0 +1,39 @@
+{
+  "title": "Valid palindrome",
+  "collection": "Two pointers",
+  "order": 10,
+  "minutes": 8,
+  "idea": "Two indices walking inward from the ends compare mirrored characters, so the first mismatch settles the answer.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/valid-palindrome",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/is-palindrome",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/is-palindrome",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/dsa/valid-palindrome",
+      "language": "javascript"
+    }
+  ]
+}

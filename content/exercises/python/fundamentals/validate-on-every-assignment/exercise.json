@@ -1,0 +1,10 @@
+{
+  "title": "Validate on every assignment",
+  "language": "python",
+  "collection": "Classes",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A property only runs when the attribute is accessed by its public name, so an __init__ that writes the private field directly skips the validation.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,1 @@
+`toObject`: Object.fromEntries(map)

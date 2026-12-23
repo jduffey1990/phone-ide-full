@@ -1,0 +1,31 @@
+{
+  "title": "Search in rotated sorted array",
+  "collection": "Binary search",
+  "order": 60,
+  "minutes": 15,
+  "idea": "At every midpoint one half of a rotated list is still sorted, and a range check on that half says which side to keep.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/search-rotated",
+      "language": "python"
+    },
+    {
+      "id": "javascript/dsa/search-rotated",
+      "language": "javascript"
+    }
+  ]
+}

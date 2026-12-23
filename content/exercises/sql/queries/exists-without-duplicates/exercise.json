@@ -1,0 +1,10 @@
+{
+  "title": "Bought any gear",
+  "language": "sql",
+  "collection": "Subqueries and CTEs",
+  "order": 30,
+  "minutes": 4,
+  "idea": "EXISTS only asks whether a match exists, so each outer row appears once however many matches it has.",
+  "origin": "authored",
+  "source": null
+}

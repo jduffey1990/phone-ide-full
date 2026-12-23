@@ -1,0 +1,10 @@
+{
+  "title": "Share in-flight requests",
+  "language": "javascript",
+  "collection": "Sharing work",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Keeping each pending promise in a Map only until it settles lets concurrent callers share one request without turning the Map into a cache.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Any() / all() over a generator",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 200,
+  "minutes": 5,
+  "idea": "On an empty iterable all returns True and any returns False, so requiring any rejects the empty input that all alone would accept.",
+  "origin": "jordan",
+  "source": "imported"
+}

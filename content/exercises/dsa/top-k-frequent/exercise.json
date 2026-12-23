@@ -1,0 +1,35 @@
+{
+  "title": "Top k frequent elements",
+  "collection": "Heaps",
+  "order": 30,
+  "minutes": 8,
+  "idea": "Counting first turns the most frequent values into the k largest counts, a ranking of plain numbers.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/top-k-frequent-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/top-k-frequent",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/top-k-frequent-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/top-k-frequent",
+      "language": "typescript"
+    }
+  ]
+}

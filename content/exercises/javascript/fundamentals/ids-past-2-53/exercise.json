@@ -1,0 +1,10 @@
+{
+  "title": "IDs past 2^53",
+  "language": "javascript",
+  "collection": "Numbers",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Integers above 2^53 cannot all be stored in a number, so arithmetic on large ids needs BigInt.",
+  "origin": "authored",
+  "source": null
+}

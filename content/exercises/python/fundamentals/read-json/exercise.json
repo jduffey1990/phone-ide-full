@@ -1,0 +1,10 @@
+{
+  "title": "Read a JSON file and total a field (from a file object)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 320,
+  "minutes": 5,
+  "idea": "Unlike csv, json.load keeps JSON types, so each order total already arrives as a float ready to sum.",
+  "origin": "jordan",
+  "source": "imported"
+}

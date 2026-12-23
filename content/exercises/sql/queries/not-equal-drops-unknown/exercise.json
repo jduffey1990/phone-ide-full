@@ -1,0 +1,10 @@
+{
+  "title": "Everyone outside Denver",
+  "language": "sql",
+  "collection": "Filtering and NULLs",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A comparison with NULL is unknown and WHERE keeps only true rows, so <> silently drops rows where the column is NULL.",
+  "origin": "authored",
+  "source": null
+}

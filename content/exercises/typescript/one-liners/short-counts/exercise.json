@@ -1,0 +1,10 @@
+{
+  "title": "Short counts",
+  "language": "typescript",
+  "collection": "Intl",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A compact NumberFormat picks the unit and the rounding for you, so 1000 reads 1K and not 1.0K.",
+  "origin": "authored",
+  "source": null
+}

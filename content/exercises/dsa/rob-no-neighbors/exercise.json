@@ -1,0 +1,12 @@
+{
+  "title": "Rob no neighbors",
+  "collection": "Dynamic programming",
+  "order": 20,
+  "minutes": 6,
+  "idea": "At each house the best total is either the best without it or the house plus the best from two back, and that choice cannot be made greedily.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [{ "id": "python/dsa/rob-no-neighbors", "language": "python" }]
+}

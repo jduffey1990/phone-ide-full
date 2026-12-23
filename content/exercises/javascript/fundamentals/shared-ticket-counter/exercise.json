@@ -1,0 +1,10 @@
+{
+  "title": "One counter for every ticket",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 30,
+  "minutes": 2,
+  "idea": "A `static` field lives on the class itself, so every instance shares one copy.",
+  "origin": "authored",
+  "source": null
+}

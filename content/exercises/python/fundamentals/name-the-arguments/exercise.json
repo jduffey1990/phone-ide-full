@@ -1,0 +1,10 @@
+{
+  "title": "Name the arguments",
+  "language": "python",
+  "collection": "Functions",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A bare * in a parameter list makes every parameter after it keyword-only, so two arguments of the same type cannot be swapped by position.",
+  "origin": "authored",
+  "source": null
+}

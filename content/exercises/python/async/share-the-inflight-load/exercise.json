@@ -1,0 +1,10 @@
+{
+  "title": "Share the in-flight load",
+  "language": "python",
+  "collection": "Shared state",
+  "order": 20,
+  "minutes": 8,
+  "idea": "Storing the pending task under its key lets every concurrent caller await the same load instead of starting their own.",
+  "origin": "authored",
+  "source": null
+}

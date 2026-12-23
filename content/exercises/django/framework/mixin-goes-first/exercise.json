@@ -1,0 +1,10 @@
+{
+  "title": "Mixin goes first",
+  "language": "python",
+  "collection": "Views and operations (self-check)",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A mixin only runs if it comes before the base view, because method lookup follows the bases from left to right.",
+  "origin": "authored",
+  "source": null
+}

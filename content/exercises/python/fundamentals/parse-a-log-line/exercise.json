@@ -1,0 +1,10 @@
+{
+  "title": "Parse a log line",
+  "language": "python",
+  "collection": "Text, time and money",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Limiting the number of splits keeps the free-text tail of a line whole, with its own spaces and punctuation intact.",
+  "origin": "authored",
+  "source": null
+}

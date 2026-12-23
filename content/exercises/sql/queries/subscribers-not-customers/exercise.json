@@ -1,0 +1,10 @@
+{
+  "title": "Subscribers who are not customers",
+  "language": "sql",
+  "collection": "Set operations",
+  "order": 20,
+  "minutes": 3,
+  "idea": "EXCEPT compares whole rows and returns each distinct row once, so it is a set difference with no NULL trap.",
+  "origin": "authored",
+  "source": null
+}

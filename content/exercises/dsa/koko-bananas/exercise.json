@@ -1,0 +1,23 @@
+{
+  "title": "Koko eating bananas",
+  "collection": "Binary search",
+  "order": 70,
+  "minutes": 15,
+  "idea": "When every speed above a workable one also works, the smallest workable speed is found by binary searching the range of possible answers with a feasibility check.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/koko-bananas",
+      "language": "python"
+    }
+  ]
+}

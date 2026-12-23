@@ -1,0 +1,10 @@
+{
+  "title": "Clean up on cancel",
+  "language": "python",
+  "collection": "Timeouts and cancellation",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Cancellation arrives as an exception at the current await, so a finally block is the one place cleanup always runs.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Maximum depth of a binary tree",
+  "collection": "Trees",
+  "order": 20,
+  "minutes": 5,
+  "idea": "A tree's depth is one more than the depth of its deeper subtree, so each node only needs the two answers from below it.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/max-depth",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/max-depth-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/max-depth",
+      "language": "typescript"
+    }
+  ]
+}

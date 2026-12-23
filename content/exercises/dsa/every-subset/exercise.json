@@ -1,0 +1,23 @@
+{
+  "title": "Every subset",
+  "collection": "Backtracking",
+  "order": 10,
+  "minutes": 6,
+  "idea": "Each item is either in or out, so the choices form a binary tree whose 2 to the n leaves are the subsets.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/every-subset",
+      "language": "python"
+    }
+  ]
+}

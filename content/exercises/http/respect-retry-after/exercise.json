@@ -1,0 +1,15 @@
+{
+  "title": "Respect Retry-After",
+  "collection": "Resilience",
+  "order": 20,
+  "minutes": 5,
+  "idea": "A Retry-After header is the server saying when to come back, so it replaces the client's own backoff guess.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/respect-retry-after", "language": "python" },
+    { "id": "javascript/apis/honor-retry-after", "language": "javascript" }
+  ]
+}

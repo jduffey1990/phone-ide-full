@@ -1,0 +1,10 @@
+{
+  "title": "Invert / regroup a dict",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 150,
+  "minutes": 5,
+  "idea": "Because several keys can share a value, inverting needs a list per value, and setdefault creates that list on first sight.",
+  "origin": "jordan",
+  "source": "imported"
+}

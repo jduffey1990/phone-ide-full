@@ -1,0 +1,31 @@
+{
+  "title": "Stop on a short page",
+  "collection": "Pagination",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A page with fewer items than the page size must be the last one, so stopping there saves the empty request at the end.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/stop-on-a-short-page",
+      "language": "python"
+    },
+    {
+      "id": "typescript/apis/stop-at-the-short-page",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/apis/stop-at-the-short-page",
+      "language": "javascript"
+    }
+  ]
+}

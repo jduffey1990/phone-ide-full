@@ -1,0 +1,23 @@
+{
+  "title": "LRU cache with a linked list",
+  "collection": "Data structures",
+  "order": 20,
+  "minutes": 25,
+  "idea": "A map from key to list node finds an entry in O(1), and a doubly linked list between two sentinels lets that node move to the recent end in O(1).",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "typescript/dsa/lru-cache-linked-list",
+      "language": "typescript"
+    }
+  ]
+}

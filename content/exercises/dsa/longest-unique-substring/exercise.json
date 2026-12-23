@@ -1,0 +1,43 @@
+{
+  "title": "Longest substring without repeating characters",
+  "collection": "Sliding window",
+  "order": 30,
+  "minutes": 10,
+  "idea": "A map of each character's last index lets the window's left edge jump past a repeat, but only when that index is still inside the window.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/longest-substring-ads",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/longest-substring",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/longest-unique-substring",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/longest-unique-substring",
+      "language": "typescript"
+    },
+    {
+      "id": "javascript/dsa/longest-unique-substring",
+      "language": "javascript"
+    }
+  ]
+}

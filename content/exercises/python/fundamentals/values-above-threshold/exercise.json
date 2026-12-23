@@ -1,0 +1,10 @@
+{
+  "title": "Values above a threshold",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 60,
+  "minutes": 2,
+  "idea": "A dict comprehension with an if clause keeps only the entries whose value passes a test.",
+  "origin": "jordan",
+  "source": "imported"
+}

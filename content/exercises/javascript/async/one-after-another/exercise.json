@@ -1,0 +1,10 @@
+{
+  "title": "One after another",
+  "language": "javascript",
+  "collection": "Promises",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Chaining each task onto the promise of the one before is what makes them run one at a time, since calling them all first starts them all.",
+  "origin": "authored",
+  "source": null
+}

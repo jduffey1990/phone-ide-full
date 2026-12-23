@@ -1,0 +1,10 @@
+{
+  "title": "Paid and refunded by month",
+  "language": "sql",
+  "collection": "Aggregation",
+  "order": 30,
+  "minutes": 4,
+  "idea": "An aggregate over a CASE only sees the rows the CASE lets through, so one pass can count several subsets side by side.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Guard only the risky line",
+  "language": "python",
+  "collection": "Errors and cleanup",
+  "order": 20,
+  "minutes": 4,
+  "idea": "An except clause catches matching errors from every line in its try block, so code that must not be covered belongs in the else block.",
+  "origin": "authored",
+  "source": null
+}

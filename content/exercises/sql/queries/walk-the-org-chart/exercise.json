@@ -1,0 +1,10 @@
+{
+  "title": "Everyone under Omar",
+  "language": "sql",
+  "collection": "Subqueries and CTEs",
+  "order": 50,
+  "minutes": 6,
+  "idea": "A recursive CTE starts from an anchor set and keeps joining the previous level until a level comes back empty.",
+  "origin": "authored",
+  "source": null
+}

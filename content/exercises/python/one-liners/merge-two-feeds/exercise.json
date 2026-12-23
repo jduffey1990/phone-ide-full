@@ -1,0 +1,10 @@
+{
+  "title": "Merge two feeds",
+  "language": "python",
+  "collection": "Lists",
+  "order": 60,
+  "minutes": 3,
+  "idea": "A slice that starts past the end is empty, so the leftovers of the longer list can be appended without checking which one is longer.",
+  "origin": "authored",
+  "source": null
+}

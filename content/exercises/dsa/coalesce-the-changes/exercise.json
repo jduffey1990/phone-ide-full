@@ -1,0 +1,14 @@
+{
+  "title": "Coalesce the changes",
+  "collection": "Data structures",
+  "order": 30,
+  "minutes": 3,
+  "idea": "Setting a key that an insertion-ordered map already holds replaces its value but keeps its first position.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "typescript/dsa/coalesce-the-changes", "language": "typescript" }
+  ]
+}

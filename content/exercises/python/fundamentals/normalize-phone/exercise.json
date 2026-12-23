@@ -1,0 +1,10 @@
+{
+  "title": "Normalize a US phone number",
+  "language": "python",
+  "collection": "Cleaning Messy Data",
+  "order": 30,
+  "minutes": 4,
+  "idea": "Deleting every non-digit with re.sub leaves only the digits, so their count alone decides which phone format applies.",
+  "origin": "jordan",
+  "source": "imported"
+}

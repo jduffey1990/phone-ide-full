@@ -1,0 +1,10 @@
+{
+  "title": "Loud missing keys",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 50,
+  "minutes": 4,
+  "idea": "A Proxy's `get` trap runs on every property read, so a missing key can throw instead of quietly giving `undefined`.",
+  "origin": "authored",
+  "source": null
+}

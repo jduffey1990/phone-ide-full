@@ -1,0 +1,10 @@
+{
+  "title": "Top N by value",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 90,
+  "minutes": 3,
+  "idea": "Sorting by value in reverse and then slicing with [:n] is safe for any n, because a slice past the end never raises.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Chunks of n",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 50,
+  "minutes": 3,
+  "idea": "The number of chunks is the length divided by the size, rounded up, and chunk i is the slice starting at i times the size.",
+  "origin": "authored",
+  "source": null
+}

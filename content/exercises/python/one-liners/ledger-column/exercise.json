@@ -1,0 +1,10 @@
+{
+  "title": "Ledger column",
+  "language": "python",
+  "collection": "Strings",
+  "order": 50,
+  "minutes": 2,
+  "idea": "A format spec composes alignment, width, digit grouping and precision in one place, in a fixed order.",
+  "origin": "authored",
+  "source": null
+}

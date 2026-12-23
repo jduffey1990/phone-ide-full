@@ -1,0 +1,10 @@
+{
+  "title": "Local calendar day",
+  "language": "typescript",
+  "collection": "Intl",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A Date is one instant with no time zone, and the calendar day only exists once you format that instant in a zone.",
+  "origin": "authored",
+  "source": null
+}

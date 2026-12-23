@@ -1,0 +1,10 @@
+{
+  "title": "One sentinel per consumer",
+  "language": "python",
+  "collection": "Queues",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A consumer blocked on queue.get() can only learn the producer is finished from something placed on the queue, and each consumer takes exactly one item.",
+  "origin": "authored",
+  "source": null
+}

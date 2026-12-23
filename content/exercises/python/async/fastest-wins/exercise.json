@@ -1,0 +1,10 @@
+{
+  "title": "Fastest wins",
+  "language": "python",
+  "collection": "Timeouts and cancellation",
+  "order": 10,
+  "minutes": 6,
+  "idea": "Once the first answer is in, the losing tasks must be cancelled and awaited, because cancel() only asks and the task stops later.",
+  "origin": "authored",
+  "source": null
+}

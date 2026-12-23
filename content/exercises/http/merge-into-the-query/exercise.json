@@ -1,0 +1,14 @@
+{
+  "title": "Merge into the query",
+  "collection": "Requests",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A URL that already has a query string has to be split into parts and its parameters merged, because appending text breaks on the second ? or a #fragment.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/merge-into-the-query", "language": "python" }
+  ]
+}

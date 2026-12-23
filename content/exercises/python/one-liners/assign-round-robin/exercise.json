@@ -1,0 +1,10 @@
+{
+  "title": "Assign round robin",
+  "language": "python",
+  "collection": "itertools and collections",
+  "order": 40,
+  "minutes": 2,
+  "idea": "Zipping a finite list with an endless cycle stops when the finite one runs out, which hands out the cycle's items in rotation.",
+  "origin": "authored",
+  "source": null
+}

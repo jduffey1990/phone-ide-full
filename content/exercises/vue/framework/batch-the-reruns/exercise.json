@@ -1,0 +1,10 @@
+{
+  "title": "Batch the reruns",
+  "language": "javascript",
+  "collection": "Reactivity from scratch",
+  "order": 40,
+  "minutes": 7,
+  "idea": "Queueing work in a deduplicating set and flushing it in a microtask turns many synchronous changes into one run.",
+  "origin": "authored",
+  "source": null
+}

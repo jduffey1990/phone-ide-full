@@ -1,0 +1,10 @@
+{
+  "title": "Undated last",
+  "language": "python",
+  "collection": "Sorting and keys",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A tuple key that starts with a missing-value flag puts those items last, and because tuples stop at the first difference, None is never compared to a date.",
+  "origin": "authored",
+  "source": null
+}

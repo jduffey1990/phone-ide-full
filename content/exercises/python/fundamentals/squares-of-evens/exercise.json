@@ -1,0 +1,10 @@
+{
+  "title": "Squares of the evens",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 40,
+  "minutes": 2,
+  "idea": "A list comprehension can filter and transform in one expression.",
+  "origin": "jordan",
+  "source": "imported"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Update one todo",
+  "language": "typescript",
+  "collection": "Copying and equality",
+  "order": 40,
+  "minutes": 5,
+  "idea": "An immutable update copies only the path from the root to the change and shares every untouched branch, so reference checks can tell what changed.",
+  "origin": "authored",
+  "source": null
+}

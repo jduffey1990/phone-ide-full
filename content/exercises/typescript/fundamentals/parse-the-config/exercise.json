@@ -1,0 +1,10 @@
+{
+  "title": "Parse the config",
+  "language": "typescript",
+  "collection": "Parsing",
+  "order": 10,
+  "minutes": 6,
+  "idea": "A cast tells the compiler to trust unknown data, while a parser checks it and builds a fresh object holding only the fields it vouched for.",
+  "origin": "authored",
+  "source": null
+}

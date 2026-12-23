@@ -1,0 +1,23 @@
+{
+  "title": "One line per user",
+  "collection": "JSONPlaceholder client",
+  "order": 10,
+  "minutes": 4,
+  "idea": "A decoded JSON array is already a list of records, so one pass over it builds the output with no parsing left to do.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/user-contact-lines",
+      "language": "python"
+    }
+  ]
+}

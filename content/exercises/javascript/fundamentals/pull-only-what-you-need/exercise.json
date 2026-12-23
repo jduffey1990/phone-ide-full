@@ -1,0 +1,10 @@
+{
+  "title": "Pull only what you need",
+  "language": "javascript",
+  "collection": "Iteration",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A generator runs only when its consumer asks for the next value, so taking n items must stop asking right after the nth.",
+  "origin": "authored",
+  "source": null
+}

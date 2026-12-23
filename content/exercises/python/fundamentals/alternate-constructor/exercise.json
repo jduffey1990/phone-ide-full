@@ -1,0 +1,10 @@
+{
+  "title": "Alternate constructor",
+  "language": "python",
+  "collection": "Classes",
+  "order": 50,
+  "minutes": 4,
+  "idea": "A classmethod receives the class it was called on, so building with cls(...) makes a parser that returns subclasses correctly.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Top two per category",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Window functions are computed after WHERE, so ranking rows and keeping the top ones takes two query levels.",
+  "origin": "authored",
+  "source": null
+}

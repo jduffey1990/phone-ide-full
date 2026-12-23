@@ -1,0 +1,10 @@
+{
+  "title": "Prices after the dollar sign",
+  "language": "javascript",
+  "collection": "Regex",
+  "order": 30,
+  "minutes": 3,
+  "idea": "A lookbehind requires certain text before the match without making that text part of the match.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Fewest coins",
+  "collection": "Dynamic programming",
+  "order": 30,
+  "minutes": 8,
+  "idea": "The fewest coins for an amount is one more than the best of the amounts one coin smaller, and building those from 0 up beats greedy, which fails for some coin sets.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [{ "id": "python/dsa/fewest-coins", "language": "python" }]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Sums to target",
+  "collection": "Backtracking",
+  "order": 30,
+  "minutes": 9,
+  "idea": "Passing the current index forward, so later choices never go back to earlier candidates, stops the same combination appearing in another order.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/sums-to-target",
+      "language": "python"
+    }
+  ]
+}

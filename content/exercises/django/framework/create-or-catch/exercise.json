@@ -1,0 +1,10 @@
+{
+  "title": "Create, or catch the race",
+  "language": "python",
+  "collection": "Data access",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Check-then-insert always has a gap, so the unique constraint decides and the loser of the race reads the winner's row.",
+  "origin": "authored",
+  "source": null
+}

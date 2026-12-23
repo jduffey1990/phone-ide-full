@@ -1,0 +1,10 @@
+{
+  "title": "Drop empty fields",
+  "language": "typescript",
+  "collection": "Entries",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Filtering entries with a nullish check, not a truthy one, keeps the real values 0, \"\" and false.",
+  "origin": "authored",
+  "source": null
+}

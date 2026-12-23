@@ -1,0 +1,23 @@
+{
+  "title": "Insert an interval",
+  "collection": "Intervals",
+  "order": 20,
+  "minutes": 8,
+  "idea": "In a sorted list, the intervals split into three runs: those that end before the new one, those that overlap it, and those that start after it.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/insert-interval",
+      "language": "python"
+    }
+  ]
+}

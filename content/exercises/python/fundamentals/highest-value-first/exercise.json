@@ -1,0 +1,10 @@
+{
+  "title": "Highest value first",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 70,
+  "minutes": 3,
+  "idea": "Passing key and reverse=True to sorted orders the items by value from highest down, and tied values keep their original order.",
+  "origin": "jordan",
+  "source": "imported"
+}

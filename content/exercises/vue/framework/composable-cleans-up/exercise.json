@@ -1,0 +1,10 @@
+{
+  "title": "A composable cleans up",
+  "language": "vue",
+  "collection": "Composition (self-check)",
+  "order": 50,
+  "minutes": 5,
+  "idea": "Lifecycle hooks called inside a composable attach to the component whose setup is running, so the composable can clean up after itself.",
+  "origin": "authored",
+  "source": null
+}

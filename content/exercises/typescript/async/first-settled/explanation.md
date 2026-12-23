@@ -1,0 +1,1 @@
+`firstSettled`: Promise.race(tasks)

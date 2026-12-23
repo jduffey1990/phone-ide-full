@@ -1,0 +1,1 @@
+`fromPairs`: new Map(pairs)

@@ -1,0 +1,27 @@
+{
+  "title": "String compression",
+  "collection": "Strings and simulation",
+  "order": 20,
+  "minutes": 10,
+  "idea": "A run is only known to be over when a different character arrives, so the final run has to be written when the string ends instead.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/compress",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/compress",
+      "language": "typescript"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Product of array except self",
+  "collection": "Prefix sums",
+  "order": 30,
+  "minutes": 12,
+  "idea": "The product of everything except one element is the product of all elements before it times the product of all elements after it, which a forward pass and a backward pass supply without division.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/product-except-self",
+      "language": "python"
+    },
+    {
+      "id": "python/dsa/product-except-self-coding-practice",
+      "language": "python"
+    },
+    {
+      "id": "typescript/dsa/product-except-self",
+      "language": "typescript"
+    }
+  ]
+}

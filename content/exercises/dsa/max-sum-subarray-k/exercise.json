@@ -1,0 +1,31 @@
+{
+  "title": "Maximum sum subarray of size k",
+  "collection": "Sliding window",
+  "order": 20,
+  "minutes": 8,
+  "idea": "A fixed-size window slides by adding the entering element and subtracting the leaving one, so each new window costs O(1) instead of a fresh sum.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/max-subarray-k",
+      "language": "python"
+    },
+    {
+      "id": "javascript/dsa/max-sum-subarray-k",
+      "language": "javascript"
+    }
+  ]
+}

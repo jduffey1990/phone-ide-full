@@ -1,0 +1,10 @@
+{
+  "title": "Await is not a yield",
+  "language": "python",
+  "collection": "Coroutines",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Awaiting a coroutine that never suspends runs it straight through, so other tasks only get a turn when something actually pauses.",
+  "origin": "authored",
+  "source": null
+}

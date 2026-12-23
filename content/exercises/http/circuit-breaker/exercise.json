@@ -1,0 +1,14 @@
+{
+  "title": "Circuit breaker",
+  "collection": "Resilience",
+  "order": 60,
+  "minutes": 12,
+  "idea": "After repeated failures, failing fast for a cool-down stops a struggling service from being hammered, with one trial call deciding whether to close again.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/circuit-breaker", "language": "python" }
+  ]
+}

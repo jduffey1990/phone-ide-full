@@ -1,0 +1,31 @@
+{
+  "title": "Daily temperatures",
+  "collection": "Stacks",
+  "order": 40,
+  "minutes": 10,
+  "idea": "A stack holds the days still waiting for a warmer one, and each warmer reading pops and settles every colder day on top.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    },
+    "javascript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/daily-temperatures",
+      "language": "python"
+    },
+    {
+      "id": "javascript/dsa/daily-temperatures",
+      "language": "javascript"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "How many days between two dates",
+  "language": "python",
+  "collection": "Dates and Times Drills",
+  "order": 20,
+  "minutes": 6,
+  "idea": "Subtracting two date objects gives a timedelta whose .days is the signed gap, with month lengths and leap years already handled.",
+  "origin": "jordan",
+  "source": "imported"
+}

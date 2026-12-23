@@ -1,0 +1,6 @@
+def counts_with_get(arr):
+    ...
+
+
+def group_by_first_letter(words):
+    ...

@@ -1,0 +1,10 @@
+{
+  "title": "One query per relation",
+  "language": "python",
+  "collection": "Data access",
+  "order": 10,
+  "minutes": 5,
+  "idea": "Collecting the keys first turns one query per row into one query per relation.",
+  "origin": "authored",
+  "source": null
+}

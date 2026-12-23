@@ -1,0 +1,10 @@
+{
+  "title": "Dict.get() / setdefault() for counting (no defaultdict)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 130,
+  "minutes": 5,
+  "idea": "Using .get(key, 0) reads a missing key as 0 without inserting it, so a plain dict can accumulate totals.",
+  "origin": "jordan",
+  "source": "imported"
+}

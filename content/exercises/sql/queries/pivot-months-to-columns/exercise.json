@@ -1,0 +1,10 @@
+{
+  "title": "Shipping by month, as columns",
+  "language": "sql",
+  "collection": "Reporting",
+  "order": 10,
+  "minutes": 5,
+  "idea": "A pivot is a GROUP BY on the row key with one conditional SUM per output column, where ELSE 0 decides between 0 and NULL.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Sort as numbers",
+  "language": "javascript",
+  "collection": "Arrays",
+  "order": 10,
+  "minutes": 2,
+  "idea": "With no comparator, `sort` compares items as strings, so 10 comes before 9.",
+  "origin": "authored",
+  "source": null
+}

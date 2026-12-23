@@ -1,0 +1,10 @@
+{
+  "title": "Stop at the first match",
+  "language": "python",
+  "collection": "Iteration",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A generator expression produces items only when asked, so taking the first match with next() stops reading the input right there.",
+  "origin": "authored",
+  "source": null
+}

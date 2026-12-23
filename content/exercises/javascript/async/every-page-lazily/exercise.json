@@ -1,0 +1,10 @@
+{
+  "title": "Every page, lazily",
+  "language": "javascript",
+  "collection": "Async iteration",
+  "order": 10,
+  "minutes": 5,
+  "idea": "An async generator fetches the next page only when its consumer asks for more, so stopping early stops the fetching too.",
+  "origin": "authored",
+  "source": null
+}

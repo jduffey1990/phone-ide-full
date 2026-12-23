@@ -1,0 +1,10 @@
+{
+  "title": "Capitalize each word",
+  "language": "python",
+  "collection": "Strings",
+  "order": 20,
+  "minutes": 3,
+  "idea": "The built-in title casing lowercases the rest of each word and treats apostrophes as breaks, so a headline is safer built word by word from the first character plus the untouched rest.",
+  "origin": "authored",
+  "source": null
+}

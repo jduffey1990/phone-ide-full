@@ -1,0 +1,10 @@
+{
+  "title": "A loop of closures",
+  "language": "typescript",
+  "collection": "Closures and this",
+  "order": 10,
+  "minutes": 2,
+  "idea": "A let in a for loop gets a fresh binding for every iteration, so each closure captures its own value instead of one shared variable.",
+  "origin": "authored",
+  "source": null
+}

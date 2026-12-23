@@ -1,0 +1,10 @@
+{
+  "title": "Chunk into pages",
+  "language": "python",
+  "collection": "Lists",
+  "order": 20,
+  "minutes": 2,
+  "idea": "A range with a step gives the start of each chunk, and a slice that runs past the end quietly stops at the end.",
+  "origin": "authored",
+  "source": null
+}

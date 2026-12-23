@@ -1,0 +1,23 @@
+{
+  "title": "Status of every URL",
+  "collection": "Concurrency",
+  "order": 20,
+  "minutes": 8,
+  "idea": "A failure caught inside its own request becomes that item's result, so the rest of a concurrent batch still comes back.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/fetch-all-statuses",
+      "language": "python"
+    }
+  ]
+}

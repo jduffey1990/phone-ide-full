@@ -1,0 +1,10 @@
+{
+  "title": "Focus on open",
+  "language": "vue",
+  "collection": "Components (self-check)",
+  "order": 50,
+  "minutes": 4,
+  "idea": "Setup runs before the DOM exists, so an element is reachable through its template ref only once the component is mounted.",
+  "origin": "authored",
+  "source": null
+}

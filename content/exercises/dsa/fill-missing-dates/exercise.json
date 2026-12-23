@@ -1,0 +1,23 @@
+{
+  "title": "Fill missing dates",
+  "collection": "Strings and simulation",
+  "order": 50,
+  "minutes": 12,
+  "idea": "A set of the dates already present turns each step of a day-by-day walk through the range into a constant-time check for whether that date is missing.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/fill-missing-dates",
+      "language": "python"
+    }
+  ]
+}

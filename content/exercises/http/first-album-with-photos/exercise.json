@@ -1,0 +1,23 @@
+{
+  "title": "A user's first album with its photos",
+  "collection": "JSONPlaceholder client",
+  "order": 80,
+  "minutes": 10,
+  "idea": "A request whose URL is built from an earlier response has to wait for that response.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/apis/first-album-with-photos",
+      "language": "python"
+    }
+  ]
+}

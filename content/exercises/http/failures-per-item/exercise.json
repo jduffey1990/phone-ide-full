@@ -1,0 +1,14 @@
+{
+  "title": "Failures per item",
+  "collection": "Concurrency",
+  "order": 50,
+  "minutes": 10,
+  "idea": "An error status is a result for that one item, while any other failure is a fault in the client that has to stop the whole batch.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/failures-per-item", "language": "python" }
+  ]
+}

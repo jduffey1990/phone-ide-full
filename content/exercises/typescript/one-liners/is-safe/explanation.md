@@ -1,0 +1,1 @@
+`isSafe`: Number.isSafeInteger(n)

@@ -1,0 +1,10 @@
+{
+  "title": "Share the request",
+  "language": "typescript",
+  "collection": "Concurrency",
+  "order": 20,
+  "minutes": 4,
+  "idea": "Caching the promise instead of the value lets concurrent callers share one request, and deleting it when it settles keeps failures from sticking.",
+  "origin": "authored",
+  "source": null
+}

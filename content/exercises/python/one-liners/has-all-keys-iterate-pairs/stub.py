@@ -1,0 +1,6 @@
+def has_all_keys(d, keys):
+    ...
+
+
+def iterate_pairs(d):
+    ...

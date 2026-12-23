@@ -1,0 +1,10 @@
+{
+  "title": "Latest request wins",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 40,
+  "minutes": 6,
+  "idea": "Responses can arrive in any order, so a response is shown only if its request is still the most recent one.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Mask a card number",
+  "language": "python",
+  "collection": "Strings",
+  "order": 30,
+  "minutes": 2,
+  "idea": "Repeating a string a negative number of times gives an empty string and slices clamp to the ends, so short input needs no special case.",
+  "origin": "authored",
+  "source": null
+}

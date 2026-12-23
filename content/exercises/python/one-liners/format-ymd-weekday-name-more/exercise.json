@@ -1,0 +1,10 @@
+{
+  "title": "Format ymd, weekday name, weekday number",
+  "language": "python",
+  "collection": "Python Vocabulary: Datetime & time",
+  "order": 20,
+  "minutes": 3,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

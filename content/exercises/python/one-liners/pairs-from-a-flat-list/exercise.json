@@ -1,0 +1,10 @@
+{
+  "title": "Pairs from a flat list",
+  "language": "python",
+  "collection": "itertools and collections",
+  "order": 60,
+  "minutes": 3,
+  "idea": "Zipping one iterator with itself pulls two consecutive items per pair, because both arguments advance the same position.",
+  "origin": "authored",
+  "source": null
+}

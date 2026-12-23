@@ -1,0 +1,10 @@
+{
+  "title": "Dedupe while PRESERVING order",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 190,
+  "minutes": 5,
+  "idea": "Dicts keep insertion order and ignore repeated keys, so dict.fromkeys drops duplicates where a set would scramble the order.",
+  "origin": "jordan",
+  "source": "imported"
+}

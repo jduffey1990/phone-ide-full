@@ -1,0 +1,1 @@
+`fetchAll`: Promise.all(tasks)

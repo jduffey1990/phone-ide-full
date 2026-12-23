@@ -1,0 +1,10 @@
+{
+  "title": "Zip columns strictly",
+  "language": "python",
+  "collection": "Lists",
+  "order": 70,
+  "minutes": 4,
+  "idea": "Columnar responses pair values by index, and plain zip silently drops the tail when the columns disagree in length.",
+  "origin": "authored",
+  "source": null
+}

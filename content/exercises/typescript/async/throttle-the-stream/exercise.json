@@ -1,0 +1,10 @@
+{
+  "title": "Throttle the stream",
+  "language": "typescript",
+  "collection": "Timing",
+  "order": 30,
+  "minutes": 4,
+  "idea": "A leading throttle runs a call when enough time has passed since the last run, so it must measure from runs, not from calls, and let the very first call through.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Age, then name",
+  "language": "python",
+  "collection": "Python Patterns",
+  "order": 80,
+  "minutes": 3,
+  "idea": "A tuple as the sort key sorts by its first element and breaks ties with the next.",
+  "origin": "jordan",
+  "source": "imported"
+}

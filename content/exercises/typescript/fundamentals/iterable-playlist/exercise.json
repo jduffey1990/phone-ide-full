@@ -1,0 +1,10 @@
+{
+  "title": "Iterable playlist",
+  "language": "typescript",
+  "collection": "Iteration",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Spread and for-of call [Symbol.iterator]() and pull until done, so a generator method makes any class iterable with a fresh cursor per loop.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "At most n at a time",
+  "language": "typescript",
+  "collection": "Concurrency",
+  "order": 10,
+  "minutes": 8,
+  "idea": "A fixed set of workers pulling from a shared index keeps exactly n tasks in flight and refills a slot the moment one frees up.",
+  "origin": "authored",
+  "source": null
+}

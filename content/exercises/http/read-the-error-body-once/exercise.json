@@ -1,0 +1,23 @@
+{
+  "title": "Read the error body once",
+  "collection": "Requests",
+  "order": 70,
+  "minutes": 5,
+  "idea": "A response body is a stream that can be read only once, so read it as text and then try to parse it, rather than trying JSON and falling back to text.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "javascript/apis/read-the-error-body-once",
+      "language": "javascript"
+    }
+  ]
+}

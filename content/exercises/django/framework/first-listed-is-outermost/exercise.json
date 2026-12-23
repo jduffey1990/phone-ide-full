@@ -1,0 +1,10 @@
+{
+  "title": "First listed is outermost",
+  "language": "python",
+  "collection": "Middleware and permissions",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Django wraps the view starting from the last middleware, so the first one listed sees the request first and the response last.",
+  "origin": "authored",
+  "source": null
+}

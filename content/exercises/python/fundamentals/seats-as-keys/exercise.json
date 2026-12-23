@@ -1,0 +1,10 @@
+{
+  "title": "Seats as keys",
+  "language": "python",
+  "collection": "Dataclasses",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A dataclass with generated equality is unhashable unless it is frozen, which makes instances immutable and therefore safe to hash by value.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Rate limit by IP",
+  "language": "javascript",
+  "collection": "HTTP semantics",
+  "order": 20,
+  "minutes": 6,
+  "idea": "A fixed-window limiter keeps one counter per client that resets when its window ends, and a 429 tells the client how long that will take.",
+  "origin": "authored",
+  "source": null
+}

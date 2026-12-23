@@ -1,0 +1,10 @@
+{
+  "title": "Sessions from clicks",
+  "language": "sql",
+  "collection": "Window functions",
+  "order": 100,
+  "minutes": 9,
+  "idea": "Flagging each row that starts something new lets a running sum of the flags number the groups.",
+  "origin": "authored",
+  "source": null
+}

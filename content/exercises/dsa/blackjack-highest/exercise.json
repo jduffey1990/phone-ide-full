@@ -1,0 +1,23 @@
+{
+  "title": "Blackjack highest",
+  "collection": "Strings and simulation",
+  "order": 40,
+  "minutes": 20,
+  "idea": "A card's rank for the highest-card question is kept apart from its point value, which is what lets four cards worth 10 have a winner among them.",
+  "variants": {
+    "python": {
+      "origin": "authored",
+      "source": null
+    },
+    "typescript": {
+      "origin": "jordan",
+      "source": "imported"
+    }
+  },
+  "formerly": [
+    {
+      "id": "typescript/dsa/blackjack-highest",
+      "language": "typescript"
+    }
+  ]
+}

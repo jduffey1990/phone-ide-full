@@ -1,0 +1,10 @@
+{
+  "title": "Freeze all the way",
+  "language": "typescript",
+  "collection": "Copying and equality",
+  "order": 30,
+  "minutes": 4,
+  "idea": "readonly is erased and Object.freeze is shallow, so runtime immutability of nested data needs a recursive freeze.",
+  "origin": "authored",
+  "source": null
+}

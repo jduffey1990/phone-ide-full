@@ -1,0 +1,10 @@
+{
+  "title": "At most n at once",
+  "language": "javascript",
+  "collection": "Promises",
+  "order": 30,
+  "minutes": 8,
+  "idea": "A fixed number of workers pulling from a shared index keeps exactly n tasks in flight and starts the next one the moment any finishes.",
+  "origin": "authored",
+  "source": null
+}

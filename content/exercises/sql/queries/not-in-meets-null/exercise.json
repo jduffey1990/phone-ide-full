@@ -1,0 +1,10 @@
+{
+  "title": "Products nobody ordered",
+  "language": "sql",
+  "collection": "Subqueries and CTEs",
+  "order": 10,
+  "minutes": 4,
+  "idea": "x NOT IN (list) is unknown when the list holds a NULL, so one NULL in the subquery empties the result.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Let cancellation through",
+  "language": "python",
+  "collection": "Timeouts and cancellation",
+  "order": 40,
+  "minutes": 4,
+  "idea": "Catching CancelledError and returning makes the task look finished instead of cancelled, which breaks timeouts and task groups built on top of it.",
+  "origin": "authored",
+  "source": null
+}

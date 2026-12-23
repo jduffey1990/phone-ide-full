@@ -1,0 +1,10 @@
+{
+  "title": "One at a time",
+  "language": "typescript",
+  "collection": "Promises",
+  "order": 40,
+  "minutes": 5,
+  "idea": "Chaining each task onto the previous one's settled promise serializes them, and swallowing the failure on the chain, not on the caller's promise, keeps one failure from blocking the rest.",
+  "origin": "authored",
+  "source": null
+}

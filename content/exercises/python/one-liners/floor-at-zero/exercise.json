@@ -1,0 +1,10 @@
+{
+  "title": "Floor at zero",
+  "language": "python",
+  "collection": "Comprehensions",
+  "order": 20,
+  "minutes": 1,
+  "idea": "An if after the for filters items out, while an if-else before the for transforms every item and keeps the length.",
+  "origin": "authored",
+  "source": null
+}

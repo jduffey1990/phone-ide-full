@@ -1,0 +1,10 @@
+{
+  "title": "Invert, first one wins",
+  "language": "javascript",
+  "collection": "Objects",
+  "order": 30,
+  "minutes": 2,
+  "idea": "When two entries land on the same key the last write wins, so reversing the entries first makes the first one win.",
+  "origin": "authored",
+  "source": null
+}

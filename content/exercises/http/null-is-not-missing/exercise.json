@@ -1,0 +1,14 @@
+{
+  "title": "Null is not missing",
+  "collection": "Data shape",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A default for a missing key is not used when the key is present with null, so the fallback has to cover null as its own case.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/null-is-not-missing", "language": "python" }
+  ]
+}

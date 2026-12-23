@@ -1,0 +1,10 @@
+{
+  "title": "Repr in a list",
+  "language": "python",
+  "collection": "Classes",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Containers display their items with repr, not str, and str falls back to repr, so a class that defines only __repr__ looks right everywhere.",
+  "origin": "authored",
+  "source": null
+}

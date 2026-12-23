@@ -1,0 +1,10 @@
+{
+  "title": "A method passed as a callback",
+  "language": "javascript",
+  "collection": "Functions and this",
+  "order": 10,
+  "minutes": 3,
+  "idea": "`this` is set by how a function is called, so a method handed over as a callback arrives without its object.",
+  "origin": "authored",
+  "source": null
+}

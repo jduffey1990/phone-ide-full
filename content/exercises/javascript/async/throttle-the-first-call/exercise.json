@@ -1,0 +1,10 @@
+{
+  "title": "Throttle from the first call",
+  "language": "javascript",
+  "collection": "Timing",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A throttle compares each call with the time of the last run, so \"never ran\" has to compare as infinitely long ago, not as time zero.",
+  "origin": "authored",
+  "source": null
+}

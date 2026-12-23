@@ -1,0 +1,10 @@
+{
+  "title": "Tags on every post",
+  "language": "python",
+  "collection": "Sets",
+  "order": 40,
+  "minutes": 2,
+  "idea": "Set intersection accepts any number of arguments at once, so unpacking a list of collections into it finds what all of them share.",
+  "origin": "authored",
+  "source": null
+}

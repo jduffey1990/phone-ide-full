@@ -1,0 +1,10 @@
+{
+  "title": "Bookings by weekday",
+  "language": "sql",
+  "collection": "Dates and strings",
+  "order": 30,
+  "minutes": 4,
+  "idea": "SQL weekday numbers start with Sunday as 0, so a Monday-first week has to be renumbered.",
+  "origin": "authored",
+  "source": null
+}

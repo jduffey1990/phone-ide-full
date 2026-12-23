@@ -1,0 +1,10 @@
+{
+  "title": "Annotated or not",
+  "language": "python",
+  "collection": "Dataclasses",
+  "order": 40,
+  "minutes": 4,
+  "idea": "A dataclass builds its fields from annotations only, so an unannotated attribute is not a field and a ClassVar annotation keeps a shared constant out of the constructor.",
+  "origin": "authored",
+  "source": null
+}

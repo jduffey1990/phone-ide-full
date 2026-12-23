@@ -1,0 +1,1 @@
+`Box`: { value: T }

@@ -1,0 +1,6 @@
+def zip_with_fill(a, b, fill):
+    ...
+
+
+def take(iterable, n):
+    ...

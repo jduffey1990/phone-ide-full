@@ -1,0 +1,10 @@
+{
+  "title": "Retry with backoff",
+  "language": "typescript",
+  "collection": "Timing",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Retries need the await inside the try to catch the failure, and doubling waits between tries, never after the last one.",
+  "origin": "authored",
+  "source": null
+}

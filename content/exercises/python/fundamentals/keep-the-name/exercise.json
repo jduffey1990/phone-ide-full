@@ -1,0 +1,10 @@
+{
+  "title": "Keep the name",
+  "language": "python",
+  "collection": "Functions",
+  "order": 40,
+  "minutes": 4,
+  "idea": "A decorator returns a different function object, so the original's name, docstring and signature are lost unless they are copied onto the wrapper.",
+  "origin": "authored",
+  "source": null
+}

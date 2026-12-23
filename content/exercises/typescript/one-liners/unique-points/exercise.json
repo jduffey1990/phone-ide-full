@@ -1,0 +1,10 @@
+{
+  "title": "Unique points",
+  "language": "typescript",
+  "collection": "Sets",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A Set compares objects by reference, so value-equal objects need a string key before they count as the same.",
+  "origin": "authored",
+  "source": null
+}

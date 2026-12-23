@@ -1,0 +1,10 @@
+{
+  "title": "Backoff with a cap",
+  "language": "python",
+  "collection": "Errors",
+  "order": 40,
+  "minutes": 7,
+  "idea": "Retries wait base, 2 x base, 4 x base and so on up to a cap, only for errors that can go away, and never after the last attempt.",
+  "origin": "authored",
+  "source": null
+}

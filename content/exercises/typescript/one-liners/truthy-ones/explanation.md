@@ -1,0 +1,1 @@
+`truthyOnes`: items.filter(Boolean)

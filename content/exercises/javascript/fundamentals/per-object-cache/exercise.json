@@ -1,0 +1,10 @@
+{
+  "title": "A cache keyed by object",
+  "language": "javascript",
+  "collection": "Maps and Sets",
+  "order": 20,
+  "minutes": 3,
+  "idea": "A WeakMap attaches data to an object from the outside, without changing the object or keeping it alive.",
+  "origin": "authored",
+  "source": null
+}

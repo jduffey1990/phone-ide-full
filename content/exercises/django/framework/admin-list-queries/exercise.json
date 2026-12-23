@@ -1,0 +1,10 @@
+{
+  "title": "Admin list queries",
+  "language": "python",
+  "collection": "Views and operations (self-check)",
+  "order": 20,
+  "minutes": 6,
+  "idea": "Admin list columns run once per row, so related data belongs in the list queryset rather than in the column method.",
+  "origin": "authored",
+  "source": null
+}

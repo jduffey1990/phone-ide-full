@@ -1,0 +1,10 @@
+{
+  "title": "Average tip",
+  "language": "sql",
+  "collection": "Aggregation",
+  "order": 20,
+  "minutes": 3,
+  "idea": "AVG divides by the number of non-NULL values, so NULLs that mean zero have to become zeros first.",
+  "origin": "authored",
+  "source": null
+}

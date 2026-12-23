@@ -1,0 +1,10 @@
+{
+  "title": "Bookings by season",
+  "language": "sql",
+  "collection": "Joins",
+  "order": 70,
+  "minutes": 4,
+  "idea": "Joining on start <= x AND x < end puts each value in exactly one half-open period, even on a boundary day.",
+  "origin": "authored",
+  "source": null
+}

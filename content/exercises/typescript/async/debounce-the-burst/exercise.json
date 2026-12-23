@@ -1,0 +1,10 @@
+{
+  "title": "Debounce the burst",
+  "language": "typescript",
+  "collection": "Timing",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Debouncing restarts one timer on every call, so fn runs once, wait ms after the last call in a burst, with that call's arguments.",
+  "origin": "authored",
+  "source": null
+}

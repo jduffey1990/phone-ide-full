@@ -1,0 +1,10 @@
+{
+  "title": "Capture the loop value",
+  "language": "python",
+  "collection": "Functions",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A closure looks up a variable when it runs, not when it is created, so functions made in a loop all see the loop variable's last value unless the current value is bound at creation.",
+  "origin": "authored",
+  "source": null
+}

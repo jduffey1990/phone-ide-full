@@ -1,0 +1,14 @@
+{
+  "title": "Space out requests",
+  "collection": "Resilience",
+  "order": 50,
+  "minutes": 7,
+  "idea": "A rate limiter claims the next free time slot before it sleeps, so concurrent callers each get their own slot instead of all waking together.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/space-out-requests", "language": "python" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Keep the latest copy",
+  "language": "sql",
+  "collection": "Data quality",
+  "order": 20,
+  "minutes": 5,
+  "idea": "Numbering each key's rows newest first, with a tie-breaker, picks exactly one survivor per key.",
+  "origin": "authored",
+  "source": null
+}

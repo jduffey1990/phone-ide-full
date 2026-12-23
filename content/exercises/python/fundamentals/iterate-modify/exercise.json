@@ -1,0 +1,10 @@
+{
+  "title": "The \"modify a list while iterating it\" trap",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 110,
+  "minutes": 5,
+  "idea": "Removing from a list while looping shifts the next item into the freed slot and skips it, so building a new list is safer.",
+  "origin": "jordan",
+  "source": "imported"
+}

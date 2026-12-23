@@ -1,0 +1,10 @@
+{
+  "title": "Safe return path",
+  "language": "javascript",
+  "collection": "Component logic",
+  "order": 70,
+  "minutes": 7,
+  "idea": "A post-login redirect taken from the URL must resolve to this site's origin, and a leading slash alone does not guarantee that.",
+  "origin": "authored",
+  "source": null
+}

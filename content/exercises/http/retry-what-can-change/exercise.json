@@ -1,0 +1,15 @@
+{
+  "title": "Retry what can change",
+  "collection": "Resilience",
+  "order": 10,
+  "minutes": 6,
+  "idea": "A 429 or 5xx can succeed on a later try, but any other 4xx will fail the same way forever, so only the first kind is retried.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/retry-what-can-change", "language": "python" },
+    { "id": "typescript/apis/retry-the-right-statuses", "language": "typescript" }
+  ]
+}

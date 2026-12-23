@@ -1,0 +1,10 @@
+{
+  "title": "Pricier than its category",
+  "language": "sql",
+  "collection": "Subqueries and CTEs",
+  "order": 20,
+  "minutes": 4,
+  "idea": "A correlated subquery is evaluated once per outer row, so it can compare each row with its own group.",
+  "origin": "authored",
+  "source": null
+}

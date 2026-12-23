@@ -1,0 +1,10 @@
+{
+  "title": "Fib",
+  "language": "python",
+  "collection": "Python Standard Library: Itertools and Functools",
+  "order": 110,
+  "minutes": 2,
+  "idea": null,
+  "origin": "jordan",
+  "source": "imported"
+}

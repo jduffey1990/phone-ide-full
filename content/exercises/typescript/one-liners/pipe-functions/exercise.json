@@ -1,0 +1,10 @@
+{
+  "title": "Pipe functions",
+  "language": "typescript",
+  "collection": "Reduce",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Folding a list of functions over a value applies them left to right, and an empty list folds to the value unchanged.",
+  "origin": "authored",
+  "source": null
+}

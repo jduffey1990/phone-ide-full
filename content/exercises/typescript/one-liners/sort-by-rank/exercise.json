@@ -1,0 +1,10 @@
+{
+  "title": "Sort by rank",
+  "language": "typescript",
+  "collection": "Sorting",
+  "order": 10,
+  "minutes": 3,
+  "idea": "A rank table turns labels into numbers for the comparator, and its lookups need ?? because the top rank is 0.",
+  "origin": "authored",
+  "source": null
+}

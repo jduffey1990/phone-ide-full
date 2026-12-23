@@ -1,0 +1,10 @@
+{
+  "title": "Read a CSV and total a numeric column by group (from a file object)",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 310,
+  "minutes": 5,
+  "idea": "CSV cells arrive as strings, so each amount needs float() before a defaultdict(float) can sum it per category.",
+  "origin": "jordan",
+  "source": "imported"
+}

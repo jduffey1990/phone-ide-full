@@ -1,0 +1,10 @@
+{
+  "title": "Complement a strand",
+  "language": "python",
+  "collection": "Strings",
+  "order": 40,
+  "minutes": 2,
+  "idea": "A translation table maps every character in a single pass, so swapping two characters does not undo itself the way chained replacements do.",
+  "origin": "authored",
+  "source": null
+}

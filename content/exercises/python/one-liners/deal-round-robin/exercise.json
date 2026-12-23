@@ -1,0 +1,10 @@
+{
+  "title": "Deal round robin",
+  "language": "python",
+  "collection": "Lists",
+  "order": 30,
+  "minutes": 2,
+  "idea": "A slice with a start and a step picks every nth item from an offset, which is exactly one player's hand in a round-robin deal.",
+  "origin": "authored",
+  "source": null
+}

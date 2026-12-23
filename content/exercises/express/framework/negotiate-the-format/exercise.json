@@ -1,0 +1,10 @@
+{
+  "title": "Negotiate the format",
+  "language": "javascript",
+  "collection": "HTTP semantics",
+  "order": 40,
+  "minutes": 5,
+  "idea": "Content negotiation answers in the first format on the client's Accept list that the server can produce, and marks the response `Vary: Accept` so caches keep the formats apart.",
+  "origin": "authored",
+  "source": null
+}

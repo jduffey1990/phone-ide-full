@@ -1,0 +1,10 @@
+{
+  "title": "Every slot",
+  "language": "python",
+  "collection": "Comprehensions",
+  "order": 10,
+  "minutes": 2,
+  "idea": "The for clauses in a comprehension nest left to right, exactly like the loops they replace, so the first clause is the outer loop.",
+  "origin": "authored",
+  "source": null
+}

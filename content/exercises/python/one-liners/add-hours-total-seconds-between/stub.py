@@ -1,0 +1,6 @@
+def add_hours(dt, n):
+    ...
+
+
+def total_seconds_between(a, b):
+    ...

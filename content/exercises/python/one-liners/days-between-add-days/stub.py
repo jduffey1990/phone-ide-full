@@ -1,0 +1,6 @@
+def days_between(a, b):
+    ...
+
+
+def add_days(dt, n):
+    ...

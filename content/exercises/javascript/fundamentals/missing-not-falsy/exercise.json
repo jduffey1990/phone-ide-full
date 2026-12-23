@@ -1,0 +1,10 @@
+{
+  "title": "Missing, not falsy",
+  "language": "javascript",
+  "collection": "Values",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Loose equality treats `null` and `undefined` as equal to each other and to nothing else, which makes `x == null` the one loose comparison worth using.",
+  "origin": "authored",
+  "source": null
+}

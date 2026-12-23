@@ -1,0 +1,10 @@
+{
+  "title": "Replace the contents",
+  "language": "vue",
+  "collection": "Composition (self-check)",
+  "order": 60,
+  "minutes": 3,
+  "idea": "Reactivity lives in the proxy, not the variable, so pointing a variable at a new reactive object is a change nothing hears.",
+  "origin": "authored",
+  "source": null
+}

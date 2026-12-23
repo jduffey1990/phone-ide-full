@@ -1,0 +1,10 @@
+{
+  "title": "At most n at once",
+  "language": "python",
+  "collection": "Bounded concurrency",
+  "order": 10,
+  "minutes": 4,
+  "idea": "A semaphore holds a fixed number of permits, so wrapping each call in it caps how many run at the same moment.",
+  "origin": "authored",
+  "source": null
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Set operations",
+  "language": "python",
+  "collection": "Pythonic Python",
+  "order": 180,
+  "minutes": 5,
+  "idea": "Converting each list to a set collapses duplicates, and set intersection and difference then give the shared, added and removed names.",
+  "origin": "jordan",
+  "source": "imported"
+}

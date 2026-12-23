@@ -1,0 +1,23 @@
+{
+  "title": "Invert a binary tree",
+  "collection": "Trees",
+  "order": 30,
+  "minutes": 5,
+  "idea": "Mirroring a tree is one exchange of the two child references, repeated at every node.",
+  "variants": {
+    "python": {
+      "origin": "jordan",
+      "source": "imported"
+    },
+    "typescript": {
+      "origin": "authored",
+      "source": null
+    }
+  },
+  "formerly": [
+    {
+      "id": "python/dsa/invert-tree",
+      "language": "python"
+    }
+  ]
+}

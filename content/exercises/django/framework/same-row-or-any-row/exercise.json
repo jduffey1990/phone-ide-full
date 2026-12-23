@@ -1,0 +1,10 @@
+{
+  "title": "Same order, or any order",
+  "language": "python",
+  "collection": "Models and querysets (self-check)",
+  "order": 20,
+  "minutes": 3,
+  "idea": "Conditions in one filter() call on a multi-valued relation must hold for the same related row, while chained filter() calls may each match a different one.",
+  "origin": "authored",
+  "source": null
+}

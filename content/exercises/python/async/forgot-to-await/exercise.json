@@ -1,0 +1,10 @@
+{
+  "title": "Forgot to await",
+  "language": "python",
+  "collection": "Coroutines",
+  "order": 10,
+  "minutes": 2,
+  "idea": "Calling an async function only builds a coroutine object, and nothing in its body runs until something awaits it.",
+  "origin": "authored",
+  "source": null
+}

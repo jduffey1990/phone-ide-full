@@ -1,0 +1,10 @@
+{
+  "title": "Cancel the stale search",
+  "language": "javascript",
+  "collection": "Control",
+  "order": 20,
+  "minutes": 4,
+  "idea": "An AbortController splits cancelling in two: the caller keeps the controller to abort, and the work only receives its signal to listen to.",
+  "origin": "authored",
+  "source": null
+}

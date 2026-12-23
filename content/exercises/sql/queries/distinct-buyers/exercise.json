@@ -1,0 +1,10 @@
+{
+  "title": "Buyers per product",
+  "language": "sql",
+  "collection": "Aggregation",
+  "order": 40,
+  "minutes": 3,
+  "idea": "COUNT(DISTINCT x) counts different values, so a customer who bought something twice is one buyer, not two.",
+  "origin": "authored",
+  "source": null
+}

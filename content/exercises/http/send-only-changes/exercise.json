@@ -1,0 +1,14 @@
+{
+  "title": "Send only the changes",
+  "collection": "Requests",
+  "order": 90,
+  "minutes": 4,
+  "idea": "A PATCH body holds exactly the fields whose values changed, and a change to null, 0, or an empty string is still a change.",
+  "variants": {
+    "python": { "origin": "authored", "source": null },
+    "typescript": { "origin": "authored", "source": null }
+  },
+  "formerly": [
+    { "id": "python/apis/send-only-changes", "language": "python" }
+  ]
+}

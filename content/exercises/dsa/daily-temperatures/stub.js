@@ -1,0 +1,2 @@
+function dailyTemperatures(temperatures) {
+}

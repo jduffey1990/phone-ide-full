@@ -1,0 +1,10 @@
+{
+  "title": "Roll back and re-raise",
+  "language": "python",
+  "collection": "Data access",
+  "order": 40,
+  "minutes": 5,
+  "idea": "An atomic block restores the state it started from when an exception escapes, then lets the exception keep going.",
+  "origin": "authored",
+  "source": null
+}

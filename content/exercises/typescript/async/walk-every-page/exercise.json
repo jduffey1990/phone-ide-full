@@ -1,0 +1,10 @@
+{
+  "title": "Walk every page",
+  "language": "typescript",
+  "collection": "Streams",
+  "order": 10,
+  "minutes": 4,
+  "idea": "An async generator yields items as pages arrive and fetches the next page only when the consumer asks for more.",
+  "origin": "authored",
+  "source": null
+}

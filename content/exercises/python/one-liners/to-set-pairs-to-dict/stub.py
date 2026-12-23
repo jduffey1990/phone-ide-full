@@ -1,0 +1,6 @@
+def to_set(s):
+    ...
+
+
+def pairs_to_dict(pairs):
+    ...

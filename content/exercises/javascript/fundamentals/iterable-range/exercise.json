@@ -1,0 +1,10 @@
+{
+  "title": "An iterable range",
+  "language": "javascript",
+  "collection": "Iteration",
+  "order": 10,
+  "minutes": 4,
+  "idea": "Any object with a `[Symbol.iterator]` method works with `for...of` and spread, and each call to that method should hand out a fresh iterator.",
+  "origin": "authored",
+  "source": null
+}
